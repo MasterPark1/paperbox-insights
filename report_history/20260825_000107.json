@@ -1,0 +1,926 @@
+{
+  "saved_at": "2026-08-25T00:01:07",
+  "label": "20260825_000107",
+  "data": {
+    "financials": {
+      "오뚜기": null,
+      "삼양식품": {
+        "period": "2026년 1분기",
+        "reprt_code": "11013",
+        "bsns_year": "2026",
+        "매출액": {
+          "current": 714406081624,
+          "previous": 529013206877
+        },
+        "영업이익": {
+          "current": 177133059786,
+          "previous": 133988454361
+        },
+        "법인세차감전순이익": {
+          "current": 201190439606,
+          "previous": 134981369047
+        },
+        "당기순이익": {
+          "current": 144515643100,
+          "previous": 98959454226
+        }
+      },
+      "농심": {
+        "period": "2026년 반기",
+        "reprt_code": "11012",
+        "bsns_year": "2026",
+        "매출액": {
+          "current": 956063105295,
+          "previous": 867725185755
+        },
+        "영업이익": {
+          "current": 59252095212,
+          "previous": 40152228653
+        },
+        "법인세차감전순이익": {
+          "current": 69584880570,
+          "previous": 47823938647
+        },
+        "당기순이익": {
+          "current": 54665696236,
+          "previous": 36412680438
+        }
+      },
+      "팔도": null
+    },
+    "ottogi_ramen_detail": {
+      "financials": {
+        "자산": 465611782,
+        "부채": 118652456,
+        "자본": 346959326,
+        "매출액": 321744852,
+        "분기순이익": 9200090,
+        "단위": "천원",
+        "period": "2026년 연간"
+      },
+      "overview_paragraphs": [
+        "□ 오뚜기라면(주)1) 회사의 법적, 상업적 명칭 명칭은 '오뚜기라면 주식회사'라고 표기하고, 영문으로는 'OTOKI RAMYON CO., LTD' 라고 표기합니다. 2) 설립일자 및 존속기간 2021년 8월 2일에 설립하여 라면류, 프리믹스류의 제조 및 판매를 주요 사업으로 영위하고 있습니다. 3) 본사의 주소 - 주소: 경기도 평택시 안중읍 서해로 1427 4) 주요 사업의 내용 회사는 각종 봉지면, 용기면, 컵면 등 라면류 및 부침가루, 튀김가루 등의 프리믹스류를 제조 및 판매하고 있습니다."
+      ],
+      "report_nm": "반기보고서 (2026.06)",
+      "period": "2026년 연간"
+    },
+    "insights": {
+      "오뚜기": {
+        "order_forecast": "오뚜기의 컵라면 및 만두 가격 인상에도 불구하고, 건강 간편식 라인업 확대와 해외 매출 증가로 인해 발주 가능성이 높아질 것으로 예상됩니다.",
+        "risks": [
+          "가격 인상으로 인한 거래처의 원가 부담 증가",
+          "원자재 가격 변동에 따른 추가 비용 발생"
+        ],
+        "opportunities": [
+          "오뚜기의 라면 부문 매출 증가 가능성",
+          "신제품 출시로 인한 소비자 수요 확대",
+          "해외 시장 진출 강화에 따른 수출 증가"
+        ],
+        "strategy": "오뚜기의 라면 부문이 전체 매출에서 중요한 비중을 차지하고 있으며, 최근 신제품 출시와 해외 매출 증가가 긍정적인 동향을 보이고 있습니다. 이에 따라, 고객 맞춤형 솔루션을 제공하고, 오뚜기의 건강 간편식 라인업에 맞춘 제품 개발을 통해 시장 점유율을 확대할 계획입니다.",
+        "priority": "A"
+      },
+      "삼양식품": {
+        "order_forecast": "삼양식품의 글로벌 인기에 힘입어 발주 가능성이 높아질 것으로 예상되며, 특히 해외 시장에서의 수요 증가가 긍정적인 영향을 미칠 것이다.",
+        "risks": [
+          "원가 상승으로 인한 가격 인상 우려",
+          "K-푸드 시장의 치열한 경쟁"
+        ],
+        "opportunities": [
+          "레드닷 디자인 어워드 수상으로 인한 브랜드 이미지 향상",
+          "불닭볶음면의 글로벌 인기 증가로 인한 매출 성장"
+        ],
+        "strategy": "삼양식품의 디자인 수상과 글로벌 인기 요소를 활용하여, 고객에게 차별화된 패키징 솔루션을 제안하고, 경쟁력을 높이는 방향으로 영업 활동을 강화할 것이다. 또한, 원가 상승에 대한 우려를 최소화하기 위해 효율적인 생산 및 공급망 관리 방안을 모색할 예정이다.",
+        "priority": "A"
+      },
+      "농심": {
+        "order_forecast": "농심의 해외 매출 증가와 e스포츠 성과를 바탕으로 발주 가능성이 높아질 것으로 예상되며, 가격 인상에 따른 소비자 반응을 주의 깊게 살펴야 합니다.",
+        "risks": [
+          "가격 인상에 따른 소비자 반발",
+          "연구개발비 감소로 인한 신제품 개발 지연",
+          "경쟁사의 가격 및 품질 경쟁"
+        ],
+        "opportunities": [
+          "해외 시장 개척으로 인한 매출 증가",
+          "e스포츠 성과를 통한 브랜드 이미지 강화",
+          "신제품 출시로 인한 시장 점유율 확대"
+        ],
+        "strategy": "농심의 라면 부문이 전체 매출의 큰 비중을 차지하고 있는 만큼, 신제품 출시와 해외 수출 확대를 적극 지원해야 합니다. 또한, 가격 인상에 따른 소비자 반응을 모니터링하여 적절한 대응 방안을 마련하는 것이 중요합니다.",
+        "priority": "A"
+      },
+      "팔도": {
+        "order_forecast": "팔도의 가격 인상으로 인해 거래처의 구매량이 줄어들 가능성이 있으며, 이는 발주량 감소로 이어질 수 있다.",
+        "risks": [
+          "가격 인상으로 인한 거래처의 구매량 감소",
+          "경쟁사와의 가격 경쟁에서 불리한 상황",
+          "소비자 부담 증가로 인한 수요 감소"
+        ],
+        "opportunities": [
+          "가격 인상에 따른 새로운 제품 개발 기회",
+          "원자재 가격 상승에 대응한 효율적인 생산 공정 개선",
+          "고객과의 장기 파트너십 강화"
+        ],
+        "strategy": "팔도의 가격 인상에 대응하기 위해 고객과의 소통을 강화하고, 가격 인상에 대한 이해를 돕는 자료를 제공해야 한다. 또한, 원가 절감을 위한 대체 원자재나 생산 공정 개선 방안을 모색하여 경쟁력을 유지해야 한다.",
+        "priority": "A"
+      }
+    },
+    "financial_comment": "삼양식품과 농심의 재무 성과를 분석해보면, 두 회사 모두 매출과 이익이 증가하는 긍정적인 추세를 보이고 있습니다. 특히, 삼양식품은 영업이익과 순이익 모두 큰 폭으로 증가하여 발주 여력이 높습니다. 농심도 매출 증가와 함께 영업이익이 개선되었지만, 삼양식품에 비해 상대적으로 낮은 영업이익률을 보입니다. \n\n따라서, 영업 우선순위는 삼양식품을 가장 먼저 고려하고, 그 다음으로 농심을 대상으로 하는 것이 바람직합니다. 오뚜기와 팔도의 재무 데이터가 없어 정확한 분석이 어려운 점은 아쉽지만, 현재로서는 삼양식품과 농심에 집중하는 전략이 효과적일 것입니다.",
+    "news_analysis": {
+      "오뚜기": {
+        "summary": "오뚜기는 '오뚜기 케챂' 출시 55주년을 맞아 IAB STUDIO와 협업한 컬렉션을 선보이며, 건강 간편식 라인업을 확대하고 있습니다. 또한, 최근 원가 상승으로 인해 컵라면과 만두 가격을 인상할 계획입니다. 해외 매출은 증가세를 보이고 있으며, 구미에 수출용 라면공장을 신설하는 등 글로벌 시장 진출을 강화하고 있습니다.",
+        "sentiment": "긍정",
+        "impact": "오뚜기의 새로운 제품 출시와 해외 매출 증가로 인해 거래처의 수익성이 개선될 가능성이 높습니다. 또한, 가격 인상 계획은 거래처의 원가 부담을 증가시킬 수 있으나, 제품의 품질 향상으로 소비자 수요를 유지할 수 있을 것입니다.",
+        "top_issues": [
+          "오뚜기 케챂 55주년 기념 컬렉션 출시",
+          "컵라면 및 만두 가격 인상",
+          "해외 매출 증가 및 구미 공장 신설"
+        ],
+        "importance": "높음"
+      },
+      "삼양식품": {
+        "summary": "삼양식품의 '삼양1963'과 '불닭소스'가 레드닷 디자인 어워드에서 패키징 디자인 부문을 수상하며 브랜드의 역사와 정체성을 현대적으로 재해석한 점이 주목받고 있다. 또한, 불닭볶음면의 글로벌 인기로 인해 해외 매출 비중이 84%에 달하며, R&D 투자도 증가하고 있다. 그러나 원가 상승과 가격 인상 우려가 존재하며, K-푸드 시장의 경쟁이 치열해지고 있다.",
+        "sentiment": "긍정",
+        "impact": "삼양식품의 디자인 수상은 브랜드 이미지 향상과 함께 해외 시장에서의 경쟁력을 높이는 데 기여할 것으로 예상된다. 불닭볶음면의 글로벌 인기는 매출 증가로 이어져 거래처와의 관계 강화에 긍정적인 영향을 미칠 것이다.",
+        "top_issues": [
+          "레드닷 디자인 어워드 수상",
+          "불닭볶음면의 글로벌 인기",
+          "원가 상승과 가격 인상 우려"
+        ],
+        "importance": "높음"
+      },
+      "농심": {
+        "summary": "농심은 최근 다양한 이슈에 직면하고 있으며, 특히 가격 인상과 관련된 뉴스가 많다. 또한, e스포츠와 관련된 성과가 긍정적으로 보도되고 있으며, 해외 매출 증가가 기대되고 있다. 그러나 연구개발비 감소와 같은 부정적인 요소도 존재한다.",
+        "sentiment": "중립",
+        "impact": "농심의 가격 인상은 소비자 반응에 따라 매출에 영향을 미칠 수 있으며, e스포츠 성과는 브랜드 이미지에 긍정적인 영향을 줄 것으로 예상된다. 해외 매출 증가 전망은 새로운 시장 개척에 도움이 될 수 있다.",
+        "top_issues": [
+          "가격 인상",
+          "e스포츠 성과",
+          "해외 매출 증가"
+        ],
+        "importance": "높음"
+      },
+      "팔도": {
+        "summary": "팔도가 오는 9월 1일부터 왕뚜껑과 팔도비빔면컵 등 일부 용기면과 음료의 가격을 평균 5% 이상 인상한다고 발표했다. 이는 원자재 가격 상승과 수익성 악화에 대응하기 위한 조치로 보인다. 최근 라면 업계 전반에서 가격 인상이 이어지고 있으며, 소비자 부담이 커질 것으로 예상된다.",
+        "sentiment": "부정",
+        "impact": "팔도의 가격 인상은 거래처에 직접적인 영향을 미칠 것으로 보인다. 고객들은 가격 상승으로 인해 구매량을 줄일 수 있으며, 이는 팔도의 매출에 부정적인 영향을 미칠 수 있다. 또한, 경쟁사와의 가격 경쟁에서도 불리한 상황이 발생할 수 있다.",
+        "top_issues": [
+          "가격 인상",
+          "원자재 비용 상승",
+          "소비자 부담 증가"
+        ],
+        "importance": "높음"
+      }
+    },
+    "disclosure_analysis": {
+      "오뚜기": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "삼양식품": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "농심": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "팔도": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      }
+    },
+    "news": {
+      "오뚜기": [
+        {
+          "title": "'55살' 오뚜기 케챂의 변신…IAB STUDIO와 협업 컬렉션 출시",
+          "link": "https://n.news.naver.com/mnews/article/421/0009130370?sid=101",
+          "pubDate": "2026-08-25T08:51:00+09:00"
+        },
+        {
+          "title": "경북도, 전국 첫 식품산업 전담국 출범…푸드테크 육성 본격화",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5054404",
+          "pubDate": "2026-08-25T08:48:00+09:00"
+        },
+        {
+          "title": "[유통갤러리] 남양유업, ‘당류 0g’ 루카스나인 시그니처 라떼 제로슈...",
+          "link": "https://theviewers.co.kr/View.aspx?No=4197668",
+          "pubDate": "2026-08-25T08:46:00+09:00"
+        },
+        {
+          "title": "오뚜기, 케챂 55주년 컬렉션→롯데웰푸드, 꼬깔콘X만선호프 협업",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=761084",
+          "pubDate": "2026-08-25T08:44:00+09:00"
+        },
+        {
+          "title": "[오늘의 신상품]hy, 두유를 발효한 요거트 2종 출시 外 아모레퍼시픽·오...",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=878732",
+          "pubDate": "2026-08-25T08:30:00+09:00"
+        },
+        {
+          "title": "[유통단신]롯데마트 제타, 최대 50% 할인행사 진행 外 SSG닷컴·여기어때...",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=878719",
+          "pubDate": "2026-08-25T08:28:00+09:00"
+        },
+        {
+          "title": "오뚜기, '아이앱 스튜디오' 손잡고 케챂 55주년 한정판 컬렉션 공개",
+          "link": "http://www.newsdream.kr/news/articleView.html?idxno=116785",
+          "pubDate": "2026-08-25T08:24:00+09:00"
+        },
+        {
+          "title": "오뚜기, 아이앱 스튜디오와 ‘케챂 55주년’ 협업…패션·굿즈 선봬",
+          "link": "https://thetracker.co.kr/View.aspx?No=4197641",
+          "pubDate": "2026-08-25T08:14:00+09:00"
+        },
+        {
+          "title": "'K라면' R&D 주춤한데…삼양식품은 상반기 2배 이상 늘렸다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009130213?sid=101",
+          "pubDate": "2026-08-25T06:30:00+09:00"
+        },
+        {
+          "title": "불닭으로 날아오른 삼양식품, 반년 만에 정규직 직원 10% 늘렸다",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=762032",
+          "pubDate": "2026-08-25T06:10:00+09:00"
+        },
+        {
+          "title": "라면 점유율 1% 하림, 보급형·어린이 라면으로 반전 노린다",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092168714",
+          "pubDate": "2026-08-25T06:00:00+09:00"
+        },
+        {
+          "title": "양준일 16만1000원 1위·빈예서·김중연 TOP3, 김혜윤 1만원 증가한 8주 ...",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16172288",
+          "pubDate": "2026-08-24T21:10:00+09:00"
+        },
+        {
+          "title": "저당·저나트륨에 통밀까지…오뚜기, 건강 간편식 라인업 확대",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=316041",
+          "pubDate": "2026-08-24T19:36:00+09:00"
+        },
+        {
+          "title": "원가 상승에 발목잡힌 K푸드… 연구개발 예산부터 줄였다",
+          "link": "https://n.news.naver.com/mnews/article/014/0005565733?sid=101",
+          "pubDate": "2026-08-24T18:42:00+09:00"
+        },
+        {
+          "title": "먹거리부터 생필품까지…유통업계, 수해 현장 '온정의 손길' 잇따라",
+          "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/08/24/2026082480044.html",
+          "pubDate": "2026-08-24T18:28:00+09:00"
+        },
+        {
+          "title": "라면·빵값 줄인상...업체별로 다른 가격 인상 전략",
+          "link": "https://n.news.naver.com/mnews/article/052/0002397511?sid=101",
+          "pubDate": "2026-08-24T18:27:00+09:00"
+        },
+        {
+          "title": "[식품家 세대교체②] 배당 늘리고 이사회 정원 줄이고",
+          "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=253036",
+          "pubDate": "2026-08-24T17:58:00+09:00"
+        },
+        {
+          "title": "'런치플레이션'에 구내식당이 임직원 복지 기준으로…급식업계, 맛뿐 아...",
+          "link": "https://n.news.naver.com/mnews/article/076/0004438821?sid=103",
+          "pubDate": "2026-08-24T17:50:00+09:00"
+        },
+        {
+          "title": "폭우 피해 거제에 온정 이어진다···유통업계, 구호물품 지원 잇따라",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=151994",
+          "pubDate": "2026-08-24T17:38:00+09:00"
+        },
+        {
+          "title": "성분 따지는 소비자 증가…식품업계, 건강 관리 기준 바뀐다",
+          "link": "https://www.polinews.co.kr/news/articleView.html?idxno=738574",
+          "pubDate": "2026-08-24T17:24:00+09:00"
+        },
+        {
+          "title": "농심 '신' vs 삼양식품 '페포'…K라면 캐릭터 IP 전쟁",
+          "link": "https://www.kpinews.kr/newsView/1065598595278926",
+          "pubDate": "2026-08-24T17:09:00+09:00"
+        },
+        {
+          "title": "[채널Who] 폭염에 이은 소비자물가 상승, 다가오는 추석에 장바구니 어...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=445465",
+          "pubDate": "2026-08-24T17:00:00+09:00"
+        },
+        {
+          "title": "원가 내렸는데 잇단 가격 인상… 명절 앞두고 '밥상 물가' 비상",
+          "link": "http://www.metroseoul.co.kr/article/20260824500435",
+          "pubDate": "2026-08-24T15:58:00+09:00"
+        },
+        {
+          "title": "상미당홀딩스·오뚜기, 거제 수해 피해지역 지원",
+          "link": "https://www.cnbizm.com/news/articleView.html?idxno=312488",
+          "pubDate": "2026-08-24T15:52:00+09:00"
+        },
+        {
+          "title": "지역 살리고 장병 돕고…식품업계 '동행'",
+          "link": "https://www.pressman.kr/news/articleView.html?idxno=103307",
+          "pubDate": "2026-08-24T15:30:00+09:00"
+        },
+        {
+          "title": "폭염·폭우에 치솟은 채솟값… 추석 밥상물가 '비상'",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=726699",
+          "pubDate": "2026-08-24T15:20:00+09:00"
+        },
+        {
+          "title": "[식품업계 7월 동향] ㈜오뚜기, 제주·경북·전남서 지역 상생 행보",
+          "link": "http://www.wsobi.com/news/articleView.html?idxno=316917",
+          "pubDate": "2026-08-24T15:00:00+09:00"
+        },
+        {
+          "title": "추석 앞두고 식품값 또 뛴다···\"원가 올랐다\" vs \"실적은 호조\"",
+          "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=257731",
+          "pubDate": "2026-08-24T14:50:00+09:00"
+        },
+        {
+          "title": "“이재민 일상 회복 돕는다”…오뚜기·농심·쿠팡 등 수해 현장 구호 ...",
+          "link": "https://n.news.naver.com/mnews/article/468/0001261615?sid=101",
+          "pubDate": "2026-08-24T14:00:00+09:00"
+        },
+        {
+          "title": "[아주사설│기본·원칙·상식] 추석 앞둔 가공식품 줄인상, 원가 부담만...",
+          "link": "https://www.ajunews.com/view/20260824133943394",
+          "pubDate": "2026-08-24T13:58:00+09:00"
+        },
+        {
+          "title": "K-라면, 상반기 해외매출 급증… 향후 전망도 밝다",
+          "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=101126",
+          "pubDate": "2026-08-24T10:58:00+09:00"
+        },
+        {
+          "title": "오뚜기, 2분기 해외 매출 15.1%↑…\"선제 구축한 글로벌 인프라 중요성...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=479825",
+          "pubDate": "2026-08-24T10:30:00+09:00"
+        }
+      ],
+      "삼양식품": [
+        {
+          "title": "삼양식품 ‘삼양1963’·’불닭소스’, 레드닷 디자인 어워드 ‘패키징...",
+          "link": "https://www.g-enews.com/view.php?ud=202608250847117654a96f092d0c_1",
+          "pubDate": "2026-08-25T08:54:00+09:00"
+        },
+        {
+          "title": "삼양식품 ‘삼양1963·불닭소스’, 세계 3대 디자인상 ‘레드닷’ 수상",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570617531453",
+          "pubDate": "2026-08-25T08:52:00+09:00"
+        },
+        {
+          "title": "'삼양1963'·'불닭소스', 레드닷 디자인 어워드 '패키징 디자인' 수상",
+          "link": "https://www.ngonews.kr/news/articleView.html?idxno=236232",
+          "pubDate": "2026-08-25T08:52:00+09:00"
+        },
+        {
+          "title": "삼양식품 삼양1963·불닭소스, 레드닷 디자인 어워드 수상",
+          "link": "https://n.news.naver.com/mnews/article/421/0009130364?sid=101",
+          "pubDate": "2026-08-25T08:49:00+09:00"
+        },
+        {
+          "title": "[유통갤러리] 남양유업, ‘당류 0g’ 루카스나인 시그니처 라떼 제로슈...",
+          "link": "https://theviewers.co.kr/View.aspx?No=4197668",
+          "pubDate": "2026-08-25T08:46:00+09:00"
+        },
+        {
+          "title": "'삼양1963'·'불닭소스', 레드닷 디자인 어워드 '패키징 부문' 수상",
+          "link": "https://n.news.naver.com/mnews/article/629/0000527163?sid=101",
+          "pubDate": "2026-08-25T08:38:00+09:00"
+        },
+        {
+          "title": "삼양식품 '삼양1963·불닭소스', 레드닷 디자인 어워드 2026 수상",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=130641",
+          "pubDate": "2026-08-25T08:36:00+09:00"
+        },
+        {
+          "title": "삼양식품, ‘삼양1963·불닭소스’ 패키지로 글로벌 디자인상 석권",
+          "link": "https://thetracker.co.kr/View.aspx?No=4197647",
+          "pubDate": "2026-08-25T08:20:00+09:00"
+        },
+        {
+          "title": "삼양식품, 레드닷 디자인 어워드 2년 연속 수상…'삼양1963·불닭소스' 패...",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=63323",
+          "pubDate": "2026-08-25T08:18:00+09:00"
+        },
+        {
+          "title": "라면이 뚫은 길 과자가 달린다… 스낵으로 번진 글로벌 K-푸드 열풍",
+          "link": "https://n.news.naver.com/mnews/article/037/0000038727?sid=101",
+          "pubDate": "2026-08-25T07:02:00+09:00"
+        },
+        {
+          "title": "\"가루는 못 내는 깊은 맛 잡아라\"…국물 삼킨 라면 '액상스프' 전쟁",
+          "link": "https://n.news.naver.com/mnews/article/008/0005404103?sid=101",
+          "pubDate": "2026-08-25T07:00:00+09:00"
+        },
+        {
+          "title": "[영상] 라면회사 넘어 ‘제2의 코카콜라’ 꿈꾼다, 삼양식품의 IP·문화...",
+          "link": "https://www.huffingtonpost.kr/article/259792",
+          "pubDate": "2026-08-25T07:00:00+09:00"
+        },
+        {
+          "title": "'K라면' R&D 주춤한데…삼양식품은 상반기 2배 이상 늘렸다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009130213?sid=101",
+          "pubDate": "2026-08-25T06:30:00+09:00"
+        },
+        {
+          "title": "불닭으로 날아오른 삼양식품, 반년 만에 정규직 직원 10% 늘렸다",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=762032",
+          "pubDate": "2026-08-25T06:10:00+09:00"
+        },
+        {
+          "title": "라면 점유율 1% 하림, 보급형·어린이 라면으로 반전 노린다",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092168714",
+          "pubDate": "2026-08-25T06:00:00+09:00"
+        },
+        {
+          "title": "삼양식품, 높은 수익성·브랜드 파워… \"지정학 리스크도 최소화\"",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=479745",
+          "pubDate": "2026-08-25T00:16:00+09:00"
+        },
+        {
+          "title": "‘삼양1963’이어 ‘짜르르’까지…우지라면이 36년 만에 살아난 이유",
+          "link": "https://n.news.naver.com/mnews/article/021/0002813516?sid=101",
+          "pubDate": "2026-08-24T21:26:00+09:00"
+        },
+        {
+          "title": "K컬처 열기, 방한여행으로…태국서 41만명 유치 총력",
+          "link": "https://n.news.naver.com/mnews/article/003/0014145172?sid=101",
+          "pubDate": "2026-08-24T19:15:00+09:00"
+        },
+        {
+          "title": "원가 상승에 발목잡힌 K푸드… 연구개발 예산부터 줄였다",
+          "link": "https://n.news.naver.com/mnews/article/014/0005565733?sid=101",
+          "pubDate": "2026-08-24T18:42:00+09:00"
+        },
+        {
+          "title": "[K브랜드 짝퉁과의 전쟁] 상표권 침해 대응에 AI로 가품 모니터링까지…...",
+          "link": "https://www.ajunews.com/view/20260820145959991",
+          "pubDate": "2026-08-24T18:12:00+09:00"
+        },
+        {
+          "title": "[K브랜드 짝퉁과의 전쟁] 이름부터 매장까지 다 베낀다…잘나가는 K브랜...",
+          "link": "https://www.ajunews.com/view/20260819174434360",
+          "pubDate": "2026-08-24T18:12:00+09:00"
+        },
+        {
+          "title": "농심 '신' vs 삼양식품 '페포'…K라면 캐릭터 IP 전쟁",
+          "link": "https://www.kpinews.kr/newsView/1065598595278926",
+          "pubDate": "2026-08-24T17:09:00+09:00"
+        },
+        {
+          "title": "원가 내렸는데 잇단 가격 인상… 명절 앞두고 '밥상 물가' 비상",
+          "link": "http://www.metroseoul.co.kr/article/20260824500435",
+          "pubDate": "2026-08-24T15:58:00+09:00"
+        },
+        {
+          "title": "위기의 K푸드, R&D 예산부터 깎았다.. K푸드 미래 성장 동력 약화 우려",
+          "link": "https://n.news.naver.com/mnews/article/014/0005565571?sid=101",
+          "pubDate": "2026-08-24T15:24:00+09:00"
+        },
+        {
+          "title": "오일머니 들고 온 중동 투자자, K-브랜드 중동 파는 '상사맨' 됐다",
+          "link": "https://n.news.naver.com/mnews/article/008/0005403789?sid=101",
+          "pubDate": "2026-08-24T14:30:00+09:00"
+        },
+        {
+          "title": "K-라면, 상반기 해외매출 급증… 향후 전망도 밝다",
+          "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=101126",
+          "pubDate": "2026-08-24T10:58:00+09:00"
+        },
+        {
+          "title": "불닭대박 예견한 투자고수…“비축해둔 현금, 이럴때 과감히 써라”",
+          "link": "https://n.news.naver.com/mnews/article/009/0005724672?sid=101",
+          "pubDate": "2026-08-24T06:07:00+09:00"
+        },
+        {
+          "title": "삼양식품, 고ASP 지역 비중 확대에 원가율 개선…주가 재평가 시동",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=479725",
+          "pubDate": "2026-08-24T00:16:00+09:00"
+        },
+        {
+          "title": "출향인사·수도권 시민 몰린 강원 고향사랑·푸드박람회…나흘간 3만명...",
+          "link": "https://n.news.naver.com/mnews/article/087/0001212915?sid=100",
+          "pubDate": "2026-08-24T00:02:00+09:00"
+        },
+        {
+          "title": "\"자산 30%는 현금으로 보유…주식 몰빵 강박부터 버려라\"",
+          "link": "https://n.news.naver.com/mnews/article/009/0005724547?sid=102",
+          "pubDate": "2026-08-23T17:20:00+09:00"
+        },
+        {
+          "title": "'불닭 흥행' 다음은 '돈 쓰는 법'…삼양식품, 자본배분 시험대",
+          "link": "http://www.metroseoul.co.kr/article/20260823500232",
+          "pubDate": "2026-08-23T15:36:00+09:00"
+        },
+        {
+          "title": "[뉴컬트렌드] BTS·불닭볶음면이 연 273조 시장 여는 법",
+          "link": "https://www.nc.press/news/articleView.html?idxno=624464",
+          "pubDate": "2026-08-23T15:11:00+09:00"
+        },
+        {
+          "title": "해외서 질주하는 K라면…삼성·LG 출신 '글로벌 베테랑' 모셨다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009127659?sid=101",
+          "pubDate": "2026-08-23T14:06:00+09:00"
+        },
+        {
+          "title": "해외 뚫고 다시 상륙…K라면 역수출 스토리[맛잘알X파일]",
+          "link": "https://n.news.naver.com/mnews/article/277/0005806034?sid=103",
+          "pubDate": "2026-08-23T08:42:00+09:00"
+        },
+        {
+          "title": "\"한국인도 이렇게는 안 먹는데\"…컵라면 국물까지 싹 써먹는 외국인들[...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005806026?sid=104",
+          "pubDate": "2026-08-23T07:17:00+09:00"
+        },
+        {
+          "title": "“맵기만 해선 안 팔려”…‘우마카라’로 일본 파고드는 K푸드[食세계...",
+          "link": "https://n.news.naver.com/mnews/article/018/0006356064?sid=101",
+          "pubDate": "2026-08-22T11:02:00+09:00"
+        },
+        {
+          "title": "\"설 자리 잃었다\" 굴욕에도…'불닭' 뜻밖의 전망 나왔다",
+          "link": "https://n.news.naver.com/mnews/article/015/0005323429?sid=101",
+          "pubDate": "2026-08-21T20:01:00+09:00"
+        },
+        {
+          "title": "팔도, 다음 달부터 컵라면·음료 가격 인상···농심·오뚜기 이어 '도...",
+          "link": "http://www.koreastocknews.com/news/articleView.html?idxno=120726",
+          "pubDate": "2026-08-21T17:20:00+09:00"
+        }
+      ],
+      "농심": [
+        {
+          "title": "상대전적 1승이 가른 LCK 왕좌, 젠지 3년 연속 정규 1위 달성",
+          "link": "https://www.goodkyung.com/news/articleView.html?idxno=290573",
+          "pubDate": "2026-08-25T08:50:00+09:00"
+        },
+        {
+          "title": "[VCT 퍼시픽 리뷰] '포기할 수 없는 상하이'...DRX-농심-T1, 8강 PO 합류",
+          "link": "https://m.sports.naver.com/esports/article/109/0005594358",
+          "pubDate": "2026-08-25T08:15:00+09:00"
+        },
+        {
+          "title": "라면이 뚫은 길 과자가 달린다… 스낵으로 번진 글로벌 K-푸드 열풍",
+          "link": "https://n.news.naver.com/mnews/article/037/0000038727?sid=101",
+          "pubDate": "2026-08-25T07:02:00+09:00"
+        },
+        {
+          "title": "\"가루는 못 내는 깊은 맛 잡아라\"…국물 삼킨 라면 '액상스프' 전쟁",
+          "link": "https://n.news.naver.com/mnews/article/008/0005404103?sid=101",
+          "pubDate": "2026-08-25T07:00:00+09:00"
+        },
+        {
+          "title": "'K라면' R&D 주춤한데…삼양식품은 상반기 2배 이상 늘렸다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009130213?sid=101",
+          "pubDate": "2026-08-25T06:30:00+09:00"
+        },
+        {
+          "title": "불닭으로 날아오른 삼양식품, 반년 만에 정규직 직원 10% 늘렸다",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=762032",
+          "pubDate": "2026-08-25T06:10:00+09:00"
+        },
+        {
+          "title": "라면 점유율 1% 하림, 보급형·어린이 라면으로 반전 노린다",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092168714",
+          "pubDate": "2026-08-25T06:00:00+09:00"
+        },
+        {
+          "title": "2026 VCT 퍼시픽 스테이지 2 플레이-인 스테이지 2주 차 종합 ‘돌고 돌...",
+          "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=224534",
+          "pubDate": "2026-08-24T22:08:00+09:00"
+        },
+        {
+          "title": "[e스포츠 종합] 컴투스 'SWC 2026' 글로벌 예선전 소식 외",
+          "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=60258",
+          "pubDate": "2026-08-24T18:38:00+09:00"
+        },
+        {
+          "title": "먹거리부터 생필품까지…유통업계, 수해 현장 '온정의 손길' 잇따라",
+          "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/08/24/2026082480044.html",
+          "pubDate": "2026-08-24T18:28:00+09:00"
+        },
+        {
+          "title": "라면·빵값 줄인상...업체별로 다른 가격 인상 전략",
+          "link": "https://n.news.naver.com/mnews/article/052/0002397511?sid=101",
+          "pubDate": "2026-08-24T18:27:00+09:00"
+        },
+        {
+          "title": "VCT 퍼시픽 스테이지 2, DRX·농심·T1·ONG 플레이오프 진출",
+          "link": "https://n.news.naver.com/mnews/article/356/0000085265?sid=004",
+          "pubDate": "2026-08-24T18:10:00+09:00"
+        },
+        {
+          "title": "젠지, 3년 연속 2026 LCK 정규 시즌 1위 달성…26일 플레이인 개막",
+          "link": "https://www.cnet.co.kr/view/?no=20260824173147",
+          "pubDate": "2026-08-24T17:40:00+09:00"
+        },
+        {
+          "title": "[e스포츠 Pick] LCK 포스트시즌 대진 확정…VCT·SWC도 다음 무대 진출자...",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=207028",
+          "pubDate": "2026-08-24T17:20:00+09:00"
+        },
+        {
+          "title": "농심 '신' vs 삼양식품 '페포'…K라면 캐릭터 IP 전쟁",
+          "link": "https://www.kpinews.kr/newsView/1065598595278926",
+          "pubDate": "2026-08-24T17:09:00+09:00"
+        },
+        {
+          "title": "[채널Who] 폭염에 이은 소비자물가 상승, 다가오는 추석에 장바구니 어...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=445465",
+          "pubDate": "2026-08-24T17:00:00+09:00"
+        },
+        {
+          "title": "'발로란트' VCT 퍼시픽 플옵 대진 완성, T1-농심-DRX-ONG 합류",
+          "link": "https://m.sports.naver.com/esports/article/236/0000256538",
+          "pubDate": "2026-08-24T17:00:00+09:00"
+        },
+        {
+          "title": "[발로란트] 2026 VCT 퍼시픽 스테이지, KRX-NS-T1 플레이오프 합류",
+          "link": "https://m.sports.naver.com/esports/article/442/0000195731",
+          "pubDate": "2026-08-24T17:00:00+09:00"
+        },
+        {
+          "title": "LCK 정규 시즌 종료, 젠지-한화-T1 순으로 순위 확정",
+          "link": "https://m.sports.naver.com/esports/article/236/0000256534",
+          "pubDate": "2026-08-24T16:43:00+09:00"
+        },
+        {
+          "title": "T1 아카데미, LCK CL 정규시즌 정상 차지",
+          "link": "https://m.sports.naver.com/esports/article/236/0000256533",
+          "pubDate": "2026-08-24T16:34:00+09:00"
+        },
+        {
+          "title": "원가 내렸는데 잇단 가격 인상… 명절 앞두고 '밥상 물가' 비상",
+          "link": "http://www.metroseoul.co.kr/article/20260824500435",
+          "pubDate": "2026-08-24T15:58:00+09:00"
+        },
+        {
+          "title": "키움 DRX·농심·T1, 플레이-인 딛고 VCT 퍼시픽 플레이오프 합류",
+          "link": "https://m.sports.naver.com/esports/article/311/0002048854",
+          "pubDate": "2026-08-24T15:46:00+09:00"
+        },
+        {
+          "title": "젠지, 3년 연속 LCK 정규 시즌 1위…19승 7패로 시즌 마감",
+          "link": "https://m.sports.naver.com/esports/article/311/0002048847",
+          "pubDate": "2026-08-24T15:40:00+09:00"
+        },
+        {
+          "title": "자사주 소각·주주환원 확정... 밸류업 정책 발표에 수혜주 일제히 환호",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=480079",
+          "pubDate": "2026-08-24T15:26:00+09:00"
+        },
+        {
+          "title": "폭염·폭우에 치솟은 채솟값… 추석 밥상물가 '비상'",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=726699",
+          "pubDate": "2026-08-24T15:20:00+09:00"
+        },
+        {
+          "title": "바이샤 게이밍 EWC 우승·젠지 LCK 정규 1위…SWC 지역컵 라인업도 윤곽",
+          "link": "https://www.onews.tv/news/articleView.html?idxno=285428",
+          "pubDate": "2026-08-24T15:10:00+09:00"
+        },
+        {
+          "title": "상하이 진출 마지막 티켓 거머쥔 '키움' '농심' 'T1' 꿈은 이어질까? '20...",
+          "link": "https://gamefocus.co.kr/detail.php?number=178503",
+          "pubDate": "2026-08-24T15:02:00+09:00"
+        },
+        {
+          "title": "추석 앞두고 식품값 또 뛴다···\"원가 올랐다\" vs \"실적은 호조\"",
+          "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=257731",
+          "pubDate": "2026-08-24T14:50:00+09:00"
+        },
+        {
+          "title": "[2026 VCT 퍼시픽 스테이지2] KRX·NS·T1·ONG, PO 진출",
+          "link": "https://n.news.naver.com/mnews/article/009/0005724945?sid=105",
+          "pubDate": "2026-08-24T14:50:00+09:00"
+        },
+        {
+          "title": "'위기 딛고 반등' KRX·NS·T1, VCT 퍼시픽 플레이오프행 티켓 획득",
+          "link": "https://m.sports.naver.com/esports/article/450/0000153555",
+          "pubDate": "2026-08-24T14:40:00+09:00"
+        },
+        {
+          "title": "총력전 선언 '댄디', \"플레이-인, 응원할 맛 나는 경기력 준비하겠다\"",
+          "link": "https://m.sports.naver.com/esports/article/109/0005594017",
+          "pubDate": "2026-08-24T14:21:00+09:00"
+        },
+        {
+          "title": "“이재민 일상 회복 돕는다”…오뚜기·농심·쿠팡 등 수해 현장 구호 ...",
+          "link": "https://n.news.naver.com/mnews/article/468/0001261615?sid=101",
+          "pubDate": "2026-08-24T14:00:00+09:00"
+        },
+        {
+          "title": "[아주사설│기본·원칙·상식] 추석 앞둔 가공식품 줄인상, 원가 부담만...",
+          "link": "https://www.ajunews.com/view/20260824133943394",
+          "pubDate": "2026-08-24T13:58:00+09:00"
+        },
+        {
+          "title": "K-라면, 상반기 해외매출 급증… 향후 전망도 밝다",
+          "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=101126",
+          "pubDate": "2026-08-24T10:58:00+09:00"
+        },
+        {
+          "title": "'로코노미' 반짝 열풍?... 식품업계, 장기 상생모델 진화",
+          "link": "http://www.newskr.kr/news/articleView.html?idxno=105812",
+          "pubDate": "2026-08-24T10:50:00+09:00"
+        },
+        {
+          "title": "[HOT 마켓 트렌드] \"에스파와 '신라면' 알린다\"…농심, 2차 글로벌 광고...",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=144078",
+          "pubDate": "2026-08-24T10:38:00+09:00"
+        },
+        {
+          "title": "K-푸드, 유럽·중남미 상설 매대 확보",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=362076",
+          "pubDate": "2026-08-24T10:26:00+09:00"
+        },
+        {
+          "title": "\"시금치 한단 7000원\" 폭염·호우에 치솟는 채솟값…가공식품도 '도미노...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005806368?sid=101",
+          "pubDate": "2026-08-24T10:04:00+09:00"
+        },
+        {
+          "title": "오뚜기, MZ세대 마음 잡았다…7월 2030 관심도 1위",
+          "link": "http://www.thebigdata.co.kr/view.php?ud=2026081123442151649511086197_23",
+          "pubDate": "2026-08-24T08:30:00+09:00"
+        }
+      ],
+      "팔도": [
+        {
+          "title": "\"가루는 못 내는 깊은 맛 잡아라\"…국물 삼킨 라면 '액상스프' 전쟁",
+          "link": "https://n.news.naver.com/mnews/article/008/0005404103?sid=101",
+          "pubDate": "2026-08-25T07:00:00+09:00"
+        },
+        {
+          "title": "왕뚜껑 가격 확 올리더니…윤호중 팔도 회장은 '배당 잔치' [참견하는 기...",
+          "link": "https://n.news.naver.com/mnews/article/215/0001263444?sid=103",
+          "pubDate": "2026-08-25T05:30:00+09:00"
+        },
+        {
+          "title": "라면·빵값 줄인상...업체별로 다른 가격 인상 전략",
+          "link": "https://n.news.naver.com/mnews/article/052/0002397511?sid=101",
+          "pubDate": "2026-08-24T18:27:00+09:00"
+        },
+        {
+          "title": "[채널Who] 폭염에 이은 소비자물가 상승, 다가오는 추석에 장바구니 어...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=445465",
+          "pubDate": "2026-08-24T17:00:00+09:00"
+        },
+        {
+          "title": "원가 내렸는데 잇단 가격 인상… 명절 앞두고 '밥상 물가' 비상",
+          "link": "http://www.metroseoul.co.kr/article/20260824500435",
+          "pubDate": "2026-08-24T15:58:00+09:00"
+        },
+        {
+          "title": "폭염·폭우에 치솟은 채솟값… 추석 밥상물가 '비상'",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=726699",
+          "pubDate": "2026-08-24T15:20:00+09:00"
+        },
+        {
+          "title": "추석 앞두고 식품값 또 뛴다···\"원가 올랐다\" vs \"실적은 호조\"",
+          "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=257731",
+          "pubDate": "2026-08-24T14:50:00+09:00"
+        },
+        {
+          "title": "[아주사설│기본·원칙·상식] 추석 앞둔 가공식품 줄인상, 원가 부담만...",
+          "link": "https://www.ajunews.com/view/20260824133943394",
+          "pubDate": "2026-08-24T13:58:00+09:00"
+        },
+        {
+          "title": "K-라면, 상반기 해외매출 급증… 향후 전망도 밝다",
+          "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=101126",
+          "pubDate": "2026-08-24T10:58:00+09:00"
+        },
+        {
+          "title": "\"시금치 한단 7000원\" 폭염·호우에 치솟는 채솟값…가공식품도 '도미노...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005806368?sid=101",
+          "pubDate": "2026-08-24T10:04:00+09:00"
+        },
+        {
+          "title": "오뚜기, MZ세대 마음 잡았다…7월 2030 관심도 1위",
+          "link": "http://www.thebigdata.co.kr/view.php?ud=2026081123442151649511086197_23",
+          "pubDate": "2026-08-24T08:30:00+09:00"
+        },
+        {
+          "title": "컵라면 가격도 내달 줄인상",
+          "link": "https://n.news.naver.com/mnews/article/020/0003742740?sid=101",
+          "pubDate": "2026-08-24T00:32:00+09:00"
+        },
+        {
+          "title": "빵·라면 줄인상…“원가 상승에 불가피” vs “왜 추석 앞두고”",
+          "link": "https://n.news.naver.com/mnews/article/025/0003546190?sid=101",
+          "pubDate": "2026-08-24T00:02:00+09:00"
+        },
+        {
+          "title": "[포토] 팔도 내달부터 가격 인상",
+          "link": "https://n.news.naver.com/mnews/article/005/0001868461?sid=101",
+          "pubDate": "2026-08-23T22:01:00+09:00"
+        },
+        {
+          "title": "팔도, '왕뚜껑·도시락' 등 용기면 및 음료 가격 인상…봉지면 가격은 ...",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=143952",
+          "pubDate": "2026-08-23T18:56:00+09:00"
+        },
+        {
+          "title": "추석 앞두고 줄줄이 가격 인상…“내릴 땐 비인기 제품, 올릴 땐 인기 제...",
+          "link": "https://n.news.naver.com/mnews/article/025/0003546148?sid=101",
+          "pubDate": "2026-08-23T17:42:00+09:00"
+        },
+        {
+          "title": "팔도, 왕뚜껑·도시락 등 가격 인상…용기면 평균 5.5%↑",
+          "link": "https://n.news.naver.com/mnews/article/468/0001261410?sid=101",
+          "pubDate": "2026-08-23T16:27:00+09:00"
+        },
+        {
+          "title": "먹거리 가격 ‘도미노 인상’…장바구니 부담 커진다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009127821?sid=101",
+          "pubDate": "2026-08-23T15:42:00+09:00"
+        },
+        {
+          "title": "가공식품 가격 잇따라 인상…추석 앞 장바구니 부담",
+          "link": "https://n.news.naver.com/mnews/article/421/0009127819?sid=101",
+          "pubDate": "2026-08-23T15:42:00+09:00"
+        },
+        {
+          "title": "가공식품 가격 잇따라 인상…",
+          "link": "https://n.news.naver.com/mnews/article/421/0009127818?sid=101",
+          "pubDate": "2026-08-23T15:42:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 왕뚜껑·비락식혜 등 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016265490?sid=101",
+          "pubDate": "2026-08-23T13:50:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 왕뚜껑·비락식혜 등 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016265485?sid=101",
+          "pubDate": "2026-08-23T13:49:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 왕뚜껑·비락식혜 등 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016265488?sid=101",
+          "pubDate": "2026-08-23T13:49:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 왕뚜껑·비락식혜 등 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016265489?sid=101",
+          "pubDate": "2026-08-23T13:49:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 왕뚜껑·비락식혜 등 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016265486?sid=101",
+          "pubDate": "2026-08-23T13:49:00+09:00"
+        },
+        {
+          "title": "팔도, 9월부터 왕뚜껑·비락식혜 가격 인상…평균 5%대↑",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=315760",
+          "pubDate": "2026-08-23T09:16:00+09:00"
+        },
+        {
+          "title": "팔도, 다음달 용기면·음료 가격 인상…평균 5%대",
+          "link": "https://n.news.naver.com/mnews/article/422/0000898248?sid=101",
+          "pubDate": "2026-08-22T08:37:00+09:00"
+        },
+        {
+          "title": "햇반 아이스크림에 굿즈까지 얹기…식품가 IP '화려한 변신",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026082111024353954",
+          "pubDate": "2026-08-22T07:22:00+09:00"
+        },
+        {
+          "title": "채소값 뛰고 가공식품 줄인상…추석 앞 밥상물가 비상[치솟는 먹거리 물...",
+          "link": "https://n.news.naver.com/mnews/article/003/0014141477?sid=101",
+          "pubDate": "2026-08-22T06:01:00+09:00"
+        },
+        {
+          "title": "‘민생’ ‘물가점검’ 외치지만...무섭게 뛰는 라면·과자·음료 가격",
+          "link": "https://n.news.naver.com/mnews/article/011/0004654027?sid=101",
+          "pubDate": "2026-08-21T23:29:00+09:00"
+        },
+        {
+          "title": "[식음료] 파리바게뜨 팀코리아 응원 / 상미당홀딩스 거제 구호물품 / 팔...",
+          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2273766",
+          "pubDate": "2026-08-21T19:00:00+09:00"
+        },
+        {
+          "title": "왕뚜껑·비락식혜까지… 9월부터 출고가 5% 이상 올린다는 팔도",
+          "link": "https://n.news.naver.com/mnews/article/021/0002812961?sid=101",
+          "pubDate": "2026-08-21T17:57:00+09:00"
+        },
+        {
+          "title": "팔도, 내달 왕뚜껑·비락식혜 등 가격 평균 5%대 인상",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=878535",
+          "pubDate": "2026-08-21T17:50:00+09:00"
+        }
+      ]
+    },
+    "disclosures": {
+      "오뚜기": [],
+      "삼양식품": [],
+      "농심": [],
+      "팔도": []
+    }
+  }
+}
