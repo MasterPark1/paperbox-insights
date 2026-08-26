@@ -1,7 +1,12 @@
 """통합 리포트 HTML을 생성하고 파일로 저장한다."""
 import os
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+KST = timezone(timedelta(hours=9))
+
+def _now_kst() -> datetime:
+    return datetime.now(KST)
 
 
 # ---------------------------------------------------------------------------
@@ -115,7 +120,7 @@ def _bullet_list(items: list) -> str:
 # ---------------------------------------------------------------------------
 
 def _build_head(days: int) -> str:
-    today = datetime.now()
+    today = _now_kst()
     start = today - timedelta(days=days)
     period = f"{start.strftime('%Y-%m-%d')} ~ {today.strftime('%Y-%m-%d')}"
     generated = today.strftime("%Y-%m-%d %H:%M:%S")
@@ -385,7 +390,7 @@ def _build_footer() -> str:
 <div style="text-align:center;padding:24px;border-top:1px solid {BORDER};
      color:{MUTED};font-size:12px;margin-top:8px;">
   본 리포트는 AI 기반으로 자동 생성되었습니다.<br>
-  <span style="font-size:11px;">PaperBox Insights &copy; {datetime.now().year}</span>
+  <span style="font-size:11px;">PaperBox Insights &copy; {_now_kst().year}</span>
 </div>"""
 
 
@@ -449,7 +454,7 @@ def generate_report(data: dict, days: int = 7, save_dir: str = "reports") -> tup
 
     # Save to file
     Path(save_dir).mkdir(parents=True, exist_ok=True)
-    filename = f"report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.html"
+    filename = f"report_{_now_kst().strftime('%Y%m%d_%H%M%S')}.html"
     file_path = str(Path(save_dir) / filename)
     with open(file_path, "w", encoding="utf-8") as f:
         f.write(html)
