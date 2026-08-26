@@ -454,24 +454,26 @@ if page == "📊 리포트 생성":
                         op_c  = fd.get("영업이익", {}).get("current") or 0
                         op_p  = fd.get("영업이익", {}).get("previous") or 0
                         rev_chg = ((rev_c - rev_p) / abs(rev_p) * 100) if rev_p else 0
+                        op_chg  = ((op_c - op_p) / abs(op_p) * 100) if op_p else 0
                         op_margin = (op_c / rev_c * 100) if rev_c else 0
                         fin_rows.append({
                             "거래처": c["name"],
                             "기간": fd.get("period", "-"),
                             "매출액(억원)": f"{rev_c/1e8:.1f}",
-                            "영업이익(억원)": f"{op_c/1e8:.1f}",
-                            "영업이익률(%)": f"{op_margin:.1f}",
                             "매출 증감률(%)": f"{rev_chg:+.1f}",
+                            "영업이익(억원)": f"{op_c/1e8:.1f}",
+                            "영업이익 증가율(%)": f"{op_chg:+.1f}",
+                            "영업이익률(%)": f"{op_margin:.1f}",
                         })
 
                 if fin_rows:
                     df = pd.DataFrame(fin_rows)
                     st.dataframe(df, use_container_width=True, hide_index=True)
 
-                    # 막대 차트
-                    companies = [r["거래처"] for r in fin_rows]
-                    rev_vals  = [float(r["매출액(억원)"]) for r in fin_rows]
-                    op_vals   = [float(r["영업이익(억원)"]) for r in fin_rows]
+                    # 막대 차트 — 매출액·영업이익 절대값
+                    companies  = [r["거래처"] for r in fin_rows]
+                    rev_vals   = [float(r["매출액(억원)"]) for r in fin_rows]
+                    op_vals    = [float(r["영업이익(억원)"]) for r in fin_rows]
 
                     fig = go.Figure(data=[
                         go.Bar(name="매출액(억원)", x=companies, y=rev_vals,
@@ -489,6 +491,29 @@ if page == "📊 리포트 생성":
                     fig.update_xaxes(showgrid=False)
                     fig.update_yaxes(gridcolor="#f0f0f0")
                     st.plotly_chart(fig, use_container_width=True)
+
+                    # 증감률 비교 차트
+                    rev_chg_vals = [float(r["매출 증감률(%)"]) for r in fin_rows]
+                    op_chg_vals  = [float(r["영업이익 증가율(%)"]) for r in fin_rows]
+
+                    fig2 = go.Figure(data=[
+                        go.Bar(name="매출 증감률(%)", x=companies, y=rev_chg_vals,
+                               marker_color="#4472C4", opacity=0.85),
+                        go.Bar(name="영업이익 증가율(%)", x=companies, y=op_chg_vals,
+                               marker_color="#ED7D31", opacity=0.85),
+                    ])
+                    fig2.update_layout(
+                        title="전년동기 대비 증감률 비교",
+                        barmode="group", height=300,
+                        margin=dict(l=0, r=0, t=40, b=0),
+                        plot_bgcolor="#fff", paper_bgcolor="#fff",
+                        legend=dict(orientation="h", y=-0.2),
+                        font=dict(family="Inter"),
+                    )
+                    fig2.add_hline(y=0, line_color="#999", line_width=1)
+                    fig2.update_xaxes(showgrid=False)
+                    fig2.update_yaxes(gridcolor="#f0f0f0", ticksuffix="%")
+                    st.plotly_chart(fig2, use_container_width=True)
 
                 if data.get("financial_comment"):
                     st.info(f"💬 AI 종합 코멘트: {data['financial_comment']}")

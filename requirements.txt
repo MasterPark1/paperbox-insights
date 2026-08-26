@@ -4,3 +4,4 @@ requests>=2.31.0
 apscheduler>=3.10.4
 plotly>=5.20.0
 pandas>=2.0.0
+python-dotenv>=1.0.0

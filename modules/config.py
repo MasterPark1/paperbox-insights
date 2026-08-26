@@ -5,6 +5,9 @@ import base64
 import requests
 from pathlib import Path
 import streamlit as st
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 RECIPIENTS_FILE = "recipients.json"
 LOG_FILE = "logs/execution.log"
