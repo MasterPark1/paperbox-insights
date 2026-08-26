@@ -1,6 +1,7 @@
 """회사 SMTP 서버를 통해 HTML 리포트를 메일로 발송한다."""
 import smtplib
 import ssl
+import re
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.mime.base import MIMEBase
@@ -11,6 +12,46 @@ import json
 import logging
 
 logger = logging.getLogger(__name__)
+
+# 이메일 클라이언트 비호환 CSS 속성 패턴
+_EMAIL_STRIP_PATTERNS = [
+    # linear-gradient → 단색으로 대체 (첫 번째 색상 추출)
+    (re.compile(r'background:linear-gradient\([^;]+?(\#[0-9a-fA-F]{3,6})[^;]*\)'), r'background:\1'),
+    # box-shadow 제거
+    (re.compile(r'box-shadow:[^;]+;'), ''),
+    # opacity → 이메일에서 무시되므로 제거 (색상은 이미 실제값)
+    (re.compile(r'opacity:[^;]+;'), ''),
+    # overflow:hidden 제거 (Outlook에서 콘텐츠 잘림)
+    (re.compile(r'overflow:hidden;?'), ''),
+    # border-radius 제거 (Outlook 미지원)
+    (re.compile(r'border-radius:[^;]+;'), ''),
+]
+
+
+def _prepare_email_html(html: str) -> str:
+    """이메일 클라이언트 호환성을 위해 HTML을 전처리한다."""
+    try:
+        from premailer import transform
+        html = transform(
+            html,
+            remove_classes=False,
+            strip_important=False,
+            allow_network=False,
+            disable_link_rewrites=True,
+        )
+    except Exception:
+        pass  # premailer 실패 시 원본 유지
+
+    # 이메일 비호환 CSS 속성 제거/대체
+    for pattern, replacement in _EMAIL_STRIP_PATTERNS:
+        html = pattern.sub(replacement, html)
+
+    # max-width 컨테이너를 이메일용 table wrapper로 감싸기
+    html = html.replace(
+        '<body ',
+        '<body style="margin:0;padding:0;background:#f4f7f9;" '
+    )
+    return html
 
 
 def send_report(
@@ -46,6 +87,7 @@ def send_report(
     from_addr = smtp_config.get("from", user)
 
     active_recipients = [r for r in recipients if r.get("active", False)]
+    html_body = _prepare_email_html(html_body)
 
     result: dict = {"success": [], "failed": []}
 
