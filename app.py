@@ -201,13 +201,18 @@ with st.sidebar:
 
     if st.button("목록 새로고침", use_container_width=True, key="btn_refresh_snapshots"):
         with st.spinner("목록 로딩 중..."):
-            st.session_state.snapshot_list = history.list_snapshots()
+            snaps, err = history.list_snapshots()
+            st.session_state.snapshot_list = snaps
+            st.session_state.snapshot_list_err = err
         st.session_state.snapshots_loaded = True
 
     if st.session_state.snapshots_loaded:
         snaps = st.session_state.snapshot_list
-        if not snaps:
-            st.caption("저장된 리포트가 없습니다.")
+        err = st.session_state.get("snapshot_list_err", "")
+        if err:
+            st.caption(f"⚠️ {err}")
+        elif not snaps:
+            st.caption("저장된 분석결과가 없습니다.")
         else:
             options = {s["display"]: s for s in snaps}
             chosen_label = st.selectbox(

@@ -114,31 +114,35 @@ def save_snapshot(data: dict, label: str = "") -> tuple[bool, str]:
 # 목록
 # ---------------------------------------------------------------------------
 
-def list_snapshots() -> list[dict]:
+def list_snapshots() -> tuple[list[dict], str]:
     """report_history/ 디렉토리의 파일 목록을 최신순으로 반환한다.
 
     Returns:
-        [{"filename": .., "path": .., "saved_at": .., "label": ..}, ...]
+        (files, error_message) — 성공 시 error_message는 ""
     """
     token = _github_token()
     if not token:
-        return []
+        return [], "GitHub 토큰이 설정되지 않았습니다. Streamlit Secrets에 GITHUB_TOKEN을 추가하세요."
 
     url = f"https://api.github.com/repos/{_GITHUB_REPO}/contents/{_HISTORY_DIR}"
-    # 캐시 무효화를 위해 현재 타임스탬프를 파라미터로 추가
-    r = requests.get(url, headers={**_headers(), "Cache-Control": "no-cache"},
-                     params={"ref": _GITHUB_BRANCH, "_ts": int(time.time())}, timeout=15)
+    try:
+        r = requests.get(url, headers={**_headers(), "Cache-Control": "no-cache"},
+                         params={"ref": _GITHUB_BRANCH, "_ts": int(time.time())}, timeout=15)
+    except Exception as e:
+        return [], f"네트워크 오류: {e}"
+
     if r.status_code == 404:
-        return []
+        return [], ""
+    if r.status_code == 401:
+        return [], "GitHub 토큰 인증 실패. 토큰을 확인하세요."
     if r.status_code != 200:
-        return []
+        return [], f"GitHub API 오류 ({r.status_code})"
 
     files = []
     for item in r.json():
         if not item.get("name", "").endswith(".json"):
             continue
         name = item["name"]
-        # 파일명에서 날짜 추출 (YYYYMMDD_HHMMSS.json)
         try:
             dt = datetime.strptime(name.replace(".json", ""), "%Y%m%d_%H%M%S")
             display = dt.strftime("%Y-%m-%d %H:%M:%S")
@@ -152,7 +156,7 @@ def list_snapshots() -> list[dict]:
         })
 
     files.sort(key=lambda x: x["filename"], reverse=True)
-    return files
+    return files, ""
 
 
 # ---------------------------------------------------------------------------
@@ -185,7 +189,7 @@ def delete_all_snapshots() -> tuple[int, int]:
     Returns:
         (성공 건수, 실패 건수)
     """
-    snapshots = list_snapshots()
+    snapshots, _ = list_snapshots()
     success, failed = 0, 0
     for snap in snapshots:
         ok, _ = delete_snapshot(snap["path"], snap["sha"])
