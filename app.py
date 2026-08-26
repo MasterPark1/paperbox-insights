@@ -827,16 +827,36 @@ elif page == "📋 리포트 조회":
             list(options.keys()),
             format_func=lambda f: f.replace("report_", "").replace(".html", "").replace("_", " "),
         )
-        col_dl, _ = st.columns([2, 8])
+        with open(options[selected], "r", encoding="utf-8") as f:
+            html_content = f.read()
+        col_dl, col_mail, _ = st.columns([2, 2, 6])
         with col_dl:
-            with open(options[selected], "r", encoding="utf-8") as f:
-                html_content = f.read()
             st.download_button(
                 "⬇ 다운로드",
                 data=html_content,
                 file_name=selected,
                 mime="text/html",
             )
+        with col_mail:
+            if st.button("✉ 메일 발송", type="secondary", use_container_width=True, key="report_view_mail"):
+                recipients = config.load_recipients()
+                active = [r for r in recipients if r.get("active")]
+                if not active:
+                    st.warning("활성화된 수신자가 없습니다.")
+                else:
+                    secrets = config.get_secrets()
+                    smtp_cfg = {
+                        "host": secrets.get("smtp_host"),
+                        "port": secrets.get("smtp_port", 587),
+                        "user": secrets.get("smtp_user"),
+                        "password": secrets.get("smtp_password"),
+                        "from": secrets.get("smtp_from"),
+                    }
+                    result = mailer.send_report(html_content, active, smtp_cfg)
+                    if result["success"]:
+                        st.success(f"발송 성공: {len(result['success'])}명")
+                    if result["failed"]:
+                        st.error(f"발송 실패: {len(result['failed'])}명")
         st.components.v1.html(html_content, height=800, scrolling=True)
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
