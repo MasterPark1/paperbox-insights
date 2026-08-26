@@ -169,7 +169,7 @@ def _build_financials_section(data: dict) -> str:
         rows.append(
             f"<tr>"
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};font-weight:600;">{company}</td>'
-            f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{MUTED};">{period}</td>'
+            f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{TEXT};font-weight:600;">{period}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};">{_fmt_억(rev_cur)}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{rev_pct_col};font-weight:600;">{rev_pct_str}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};">{_fmt_억(op_cur)}</td>'
@@ -199,7 +199,7 @@ def _build_financials_section(data: dict) -> str:
     <thead>
       <tr style="background:{PRIMARY};color:#fff;">
         <th style="padding:10px 14px;text-align:left;">거래처</th>
-        <th style="padding:10px 14px;text-align:left;">기간</th>
+        <th style="padding:10px 14px;text-align:left;">보고서 기준 (분기/반기/연간)</th>
         <th style="padding:10px 14px;text-align:right;">매출액 (당기)</th>
         <th style="padding:10px 14px;text-align:right;">매출액 증가율 (전기대비)</th>
         <th style="padding:10px 14px;text-align:right;">영업이익 (당기)</th>
@@ -214,6 +214,17 @@ def _build_financials_section(data: dict) -> str:
   </div>
   {comment_block}
 </div>"""
+
+
+def _get_ottogi_ramen(data: dict) -> dict | None:
+    """ottogi_ramen 또는 ottogi_ramen_detail에서 재무 데이터를 가져온다."""
+    ramen = data.get("ottogi_ramen")
+    if ramen is not None:
+        return ramen
+    detail = data.get("ottogi_ramen_detail")
+    if detail and isinstance(detail, dict):
+        return detail.get("financials")
+    return None
 
 
 def _build_ottogi_ramen_block(ramen: dict, ottogi_news: list | None = None) -> str:
@@ -379,7 +390,7 @@ def _build_company_section(company: str, data: dict) -> str:
   <div style="padding:16px 20px;">
     {_card("뉴스 요약", news_body, PRIMARY_CONTAINER)}
     {_card("공시 분석", disc_body, SECONDARY)}
-    {_build_ottogi_ramen_block(data.get("ottogi_ramen"), data.get("news", {}).get("오뚜기", [])) if company == "오뚜기" else ""}
+    {_build_ottogi_ramen_block(_get_ottogi_ramen(data), data.get("news", {}).get("오뚜기", [])) if company == "오뚜기" else ""}
     {_card("영업 인사이트", insight_body, PRIMARY)}
   </div>
 </div>"""
