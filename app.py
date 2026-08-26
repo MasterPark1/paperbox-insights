@@ -229,9 +229,16 @@ with st.sidebar:
                         with st.spinner("로딩 중..."):
                             snap = history.load_snapshot(snap_info["path"])
                         if snap:
-                            st.session_state.report_data = snap["data"]
-                            st.session_state.report_html = None
-                            st.session_state.report_path = None
+                            loaded_data = snap["data"]
+                            st.session_state.report_data = loaded_data
+                            # 불러온 데이터로 HTML 리포트도 즉시 생성 (메일 발송 가능하게)
+                            try:
+                                html_str, file_path = report.generate_report(loaded_data)
+                                st.session_state.report_html = html_str
+                                st.session_state.report_path = file_path
+                            except Exception:
+                                st.session_state.report_html = None
+                                st.session_state.report_path = None
                             try:
                                 _dt = datetime.strptime(snap_info["display"], "%Y-%m-%d %H:%M:%S")
                                 st.session_state.report_generated_at = _dt.strftime("%y.%m.%d %H:%M")

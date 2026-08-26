@@ -28,8 +28,10 @@ _EMAIL_STRIP_PATTERNS = [
 ]
 
 
-def _prepare_email_html(html: str) -> str:
+def _prepare_email_html(html: str | None) -> str:
     """이메일 클라이언트 호환성을 위해 HTML을 전처리한다."""
+    if not html:
+        return ""
     try:
         from premailer import transform
         html = transform(
