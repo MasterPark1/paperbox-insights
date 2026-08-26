@@ -211,32 +211,36 @@ def _build_financials_section(data: dict) -> str:
 </div>"""
 
 
-def _build_ottogi_ramen_block(ramen: dict) -> str:
-    """오뚜기라면㈜ 종속회사 요약 재무현황 카드를 생성한다."""
-    if not ramen:
+def _build_ottogi_ramen_block(ramen: dict, ottogi_news: list | None = None) -> str:
+    """오뚜기라면㈜ 종속회사 요약 재무현황 + 관련 뉴스 링크 카드를 생성한다."""
+    if not ramen and not ottogi_news:
         return ""
 
-    def _fmt_mn(v):
-        if v is None:
-            return "N/A"
-        return f"{v // 1_000:,.0f}백만원"
+    body = ""
 
-    period = ramen.get("period", "")
-    unit = ramen.get("단위", "천원")
-    cells = [
-        ("자산", _fmt_mn(ramen.get("자산"))),
-        ("부채", _fmt_mn(ramen.get("부채"))),
-        ("자본", _fmt_mn(ramen.get("자본"))),
-        ("매출액", _fmt_mn(ramen.get("매출액"))),
-        ("순이익", _fmt_mn(ramen.get("분기순이익"))),
-    ]
-    td = "".join(
-        f'<td style="padding:8px 12px;border-bottom:1px solid {BORDER};font-size:13px;">'
-        f'<div style="font-size:11px;color:{MUTED};margin-bottom:2px;">{label}</div>'
-        f'<strong style="font-variant-numeric:tabular-nums;">{val}</strong></td>'
-        for label, val in cells
-    )
-    body = f"""
+    # 재무현황 테이블
+    if ramen:
+        def _fmt_mn(v):
+            if v is None:
+                return "N/A"
+            return f"{v // 1_000:,.0f}백만원"
+
+        period = ramen.get("period", "")
+        unit = ramen.get("단위", "천원")
+        cells = [
+            ("자산", _fmt_mn(ramen.get("자산"))),
+            ("부채", _fmt_mn(ramen.get("부채"))),
+            ("자본", _fmt_mn(ramen.get("자본"))),
+            ("매출액", _fmt_mn(ramen.get("매출액"))),
+            ("순이익", _fmt_mn(ramen.get("분기순이익"))),
+        ]
+        td = "".join(
+            f'<td style="padding:8px 12px;border-bottom:1px solid {BORDER};font-size:13px;">'
+            f'<div style="font-size:11px;color:{MUTED};margin-bottom:2px;">{label}</div>'
+            f'<strong style="font-variant-numeric:tabular-nums;">{val}</strong></td>'
+            for label, val in cells
+        )
+        body += f"""
 <div style="font-size:12px;color:{MUTED};margin-bottom:8px;">
   DART 사업보고서 종속회사 요약재무 ({period} / 단위:{unit})
 </div>
@@ -245,7 +249,30 @@ def _build_ottogi_ramen_block(ramen: dict) -> str:
     <tr>{td}</tr>
   </table>
 </div>"""
-    return _card("오뚜기라면㈜ 종속회사 재무현황", body, "#7b4f00")
+
+    # 오뚜기라면 관련 뉴스 링크
+    ramen_news = [
+        item for item in (ottogi_news or [])
+        if "라면" in item.get("title", "") + item.get("description", "")
+    ]
+    if ramen_news:
+        news_links = "".join(
+            f'<div style="font-size:12px;margin-top:4px;">'
+            f'<a href="{item.get("link","#")}" target="_blank" style="color:{PRIMARY_CONTAINER};text-decoration:none;">'
+            f'{item.get("title","(제목 없음)")}</a>'
+            f'<span style="color:{MUTED};margin-left:6px;">{item.get("pubDate","")}</span>'
+            f'</div>'
+            for item in ramen_news[:5]
+        )
+        body += f"""
+<div style="margin-top:12px;border-top:1px solid {BORDER};padding-top:8px;">
+  <div style="font-size:12px;font-weight:600;color:{MUTED};margin-bottom:4px;">오뚜기라면 관련 뉴스</div>
+  {news_links}
+</div>"""
+
+    if not body:
+        return ""
+    return _card("오뚜기라면㈜ 종속회사 재무현황 및 관련 뉴스", body, "#7b4f00")
 
 
 def _build_company_section(company: str, data: dict) -> str:
@@ -347,7 +374,7 @@ def _build_company_section(company: str, data: dict) -> str:
   <div style="padding:16px 20px;">
     {_card("뉴스 요약", news_body, PRIMARY_CONTAINER)}
     {_card("공시 분석", disc_body, SECONDARY)}
-    {_build_ottogi_ramen_block(data.get("ottogi_ramen")) if company == "오뚜기" else ""}
+    {_build_ottogi_ramen_block(data.get("ottogi_ramen"), data.get("news", {}).get("오뚜기", [])) if company == "오뚜기" else ""}
     {_card("영업 인사이트", insight_body, PRIMARY)}
   </div>
 </div>"""
