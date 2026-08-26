@@ -227,7 +227,7 @@ def _get_ottogi_ramen(data: dict) -> dict | None:
     return None
 
 
-def _build_ottogi_ramen_block(ramen: dict, ottogi_news: list | None = None) -> str:
+def _build_ottogi_ramen_block(ramen: dict, ottogi_news: list | None = None, period_override: str | None = None) -> str:
     """오뚜기라면㈜ 종속회사 요약 재무현황 + 관련 뉴스 링크 카드를 생성한다."""
     if not ramen and not ottogi_news:
         return ""
@@ -241,7 +241,7 @@ def _build_ottogi_ramen_block(ramen: dict, ottogi_news: list | None = None) -> s
                 return "N/A"
             return f"{v // 1_000:,.0f}백만원"
 
-        period = ramen.get("period", "")
+        period = period_override or ramen.get("period", "")
         unit = ramen.get("단위", "천원")
         cells = [
             ("자산", _fmt_mn(ramen.get("자산"))),
@@ -390,7 +390,7 @@ def _build_company_section(company: str, data: dict) -> str:
   <div style="padding:16px 20px;">
     {_card("뉴스 요약", news_body, PRIMARY_CONTAINER)}
     {_card("공시 분석", disc_body, SECONDARY)}
-    {_build_ottogi_ramen_block(_get_ottogi_ramen(data), data.get("news", {}).get("오뚜기", [])) if company == "오뚜기" else ""}
+    {_build_ottogi_ramen_block(_get_ottogi_ramen(data), data.get("news", {}).get("오뚜기", []), (data.get("financials") or {}).get("오뚜기", {}).get("period")) if company == "오뚜기" else ""}
     {_card("영업 인사이트", insight_body, PRIMARY)}
   </div>
 </div>"""
