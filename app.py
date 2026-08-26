@@ -6,7 +6,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import json
 import os
 
@@ -411,6 +411,8 @@ if page == "📊 리포트 생성":
                 st.session_state.report_data = data
                 st.session_state.report_html = html_str
                 st.session_state.report_path = file_path
+                _kst = timezone(timedelta(hours=9))
+                st.session_state.report_generated_at = datetime.now(_kst).strftime("%y.%m.%d %H:%M")
             st.session_state.gen_step = 4
             render_steps(4)
 
@@ -433,9 +435,11 @@ if page == "📊 리포트 생성":
                 "mail_failed": 0,
             })
 
-    # 리포트 미리보기 영역
+    # 분석 결과 영역
     with col_prev:
-        st.markdown('<div class="card-title">리포트 미리보기</div>', unsafe_allow_html=True)
+        _gen_at = st.session_state.get("report_generated_at", "")
+        _title_suffix = f' <span style="font-size:13px;font-weight:400;color:#666;">( 분석시간: {_gen_at} 기준)</span>' if _gen_at else ""
+        st.markdown(f'<div class="card-title">분석 결과{_title_suffix}</div>', unsafe_allow_html=True)
 
         if st.session_state.report_data:
             data = st.session_state.report_data
