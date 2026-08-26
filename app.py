@@ -226,6 +226,12 @@ with st.sidebar:
                         st.session_state.report_data = snap["data"]
                         st.session_state.report_html = None
                         st.session_state.report_path = None
+                        # 목록에 표시된 시간(YYYY-MM-DD HH:MM:SS)을 YY.MM.DD HH:MM 형태로 변환
+                        try:
+                            _dt = datetime.strptime(snap_info["display"], "%Y-%m-%d %H:%M:%S")
+                            st.session_state.report_generated_at = _dt.strftime("%y.%m.%d %H:%M")
+                        except Exception:
+                            st.session_state.report_generated_at = snap_info.get("display", "")
                         st.success(f"✅ {chosen_label} 불러옴")
                         st.rerun()
                     else:
