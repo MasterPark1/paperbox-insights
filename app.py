@@ -190,93 +190,93 @@ with st.sidebar:
         label_visibility="collapsed",
     )
 
-    # ── 이전 리포트 불러오기 ──
-    st.divider()
-    st.markdown('<div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.85);margin-bottom:6px">📂 이전 분석결과 불러오기</div>', unsafe_allow_html=True)
+    # ── 이전 분석결과 불러오기 (리포트 생성 메뉴에서만 표시) ──
+    if page == "📊 리포트 생성":
+        st.divider()
+        st.markdown('<div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.85);margin-bottom:6px">📂 이전 분석결과 불러오기</div>', unsafe_allow_html=True)
 
-    if "snapshots_loaded" not in st.session_state:
-        st.session_state.snapshots_loaded = False
-    if "snapshot_list" not in st.session_state:
-        st.session_state.snapshot_list = []
+        if "snapshots_loaded" not in st.session_state:
+            st.session_state.snapshots_loaded = False
+        if "snapshot_list" not in st.session_state:
+            st.session_state.snapshot_list = []
 
-    if st.button("목록 새로고침", use_container_width=True, key="btn_refresh_snapshots"):
-        with st.spinner("목록 로딩 중..."):
-            snaps, err = history.list_snapshots()
-            st.session_state.snapshot_list = snaps
-            st.session_state.snapshot_list_err = err
-        st.session_state.snapshots_loaded = True
+        if st.button("목록 새로고침", use_container_width=True, key="btn_refresh_snapshots"):
+            with st.spinner("목록 로딩 중..."):
+                snaps, err = history.list_snapshots()
+                st.session_state.snapshot_list = snaps
+                st.session_state.snapshot_list_err = err
+            st.session_state.snapshots_loaded = True
 
-    if st.session_state.snapshots_loaded:
-        snaps = st.session_state.snapshot_list
-        err = st.session_state.get("snapshot_list_err", "")
-        if err:
-            st.caption(f"⚠️ {err}")
-        elif not snaps:
-            st.caption("저장된 분석결과가 없습니다.")
-        else:
-            options = {s["display"]: s for s in snaps}
-            chosen_label = st.selectbox(
-                "날짜 선택",
-                list(options.keys()),
-                label_visibility="collapsed",
-                key="sel_snapshot",
-            )
-            col_load, col_del = st.columns(2)
-            with col_load:
-                if st.button("불러오기", use_container_width=True, key="btn_load_snap"):
-                    snap_info = options[chosen_label]
-                    with st.spinner("로딩 중..."):
-                        snap = history.load_snapshot(snap_info["path"])
-                    if snap:
-                        st.session_state.report_data = snap["data"]
-                        st.session_state.report_html = None
-                        st.session_state.report_path = None
-                        # 목록에 표시된 시간(YYYY-MM-DD HH:MM:SS)을 YY.MM.DD HH:MM 형태로 변환
-                        try:
-                            _dt = datetime.strptime(snap_info["display"], "%Y-%m-%d %H:%M:%S")
-                            st.session_state.report_generated_at = _dt.strftime("%y.%m.%d %H:%M")
-                        except Exception:
-                            st.session_state.report_generated_at = snap_info.get("display", "")
-                        st.success(f"✅ {chosen_label} 불러옴")
-                        st.rerun()
-                    else:
-                        st.error("불러오기 실패")
-            with col_del:
-                if st.button("삭제", use_container_width=True, key="btn_del_snap"):
-                    snap_info = options[chosen_label]
-                    ok, msg = history.delete_snapshot(snap_info["path"], snap_info["sha"])
-                    if ok:
-                        st.session_state.snapshot_list = [
-                            s for s in snaps if s["filename"] != snap_info["filename"]
-                        ]
-                        st.success("삭제 완료")
-                        st.rerun()
-                    else:
-                        st.error(msg)
-
-            if "confirm_delete_all" not in st.session_state:
-                st.session_state.confirm_delete_all = False
-
-            if not st.session_state.confirm_delete_all:
-                if st.button("🗑 전체 삭제", use_container_width=True, key="btn_del_all"):
-                    st.session_state.confirm_delete_all = True
-                    st.rerun()
+        if st.session_state.snapshots_loaded:
+            snaps = st.session_state.snapshot_list
+            err = st.session_state.get("snapshot_list_err", "")
+            if err:
+                st.caption(f"⚠️ {err}")
+            elif not snaps:
+                st.caption("저장된 분석결과가 없습니다.")
             else:
-                st.warning(f"⚠️ 저장된 리포트 {len(snaps)}개를 모두 삭제합니다.")
-                c1, c2 = st.columns(2)
-                with c1:
-                    if st.button("확인", use_container_width=True, key="btn_del_all_confirm"):
-                        with st.spinner("삭제 중..."):
-                            ok_cnt, fail_cnt = history.delete_all_snapshots()
-                        st.session_state.snapshot_list = []
-                        st.session_state.snapshots_loaded = False
-                        st.session_state.confirm_delete_all = False
-                        st.success(f"✅ {ok_cnt}개 삭제 완료" + (f" ({fail_cnt}개 실패)" if fail_cnt else ""))
+                options = {s["display"]: s for s in snaps}
+                chosen_label = st.selectbox(
+                    "날짜 선택",
+                    list(options.keys()),
+                    label_visibility="collapsed",
+                    key="sel_snapshot",
+                )
+                col_load, col_del = st.columns(2)
+                with col_load:
+                    if st.button("불러오기", use_container_width=True, key="btn_load_snap"):
+                        snap_info = options[chosen_label]
+                        with st.spinner("로딩 중..."):
+                            snap = history.load_snapshot(snap_info["path"])
+                        if snap:
+                            st.session_state.report_data = snap["data"]
+                            st.session_state.report_html = None
+                            st.session_state.report_path = None
+                            try:
+                                _dt = datetime.strptime(snap_info["display"], "%Y-%m-%d %H:%M:%S")
+                                st.session_state.report_generated_at = _dt.strftime("%y.%m.%d %H:%M")
+                            except Exception:
+                                st.session_state.report_generated_at = snap_info.get("display", "")
+                            st.success(f"✅ {chosen_label} 불러옴")
+                            st.rerun()
+                        else:
+                            st.error("불러오기 실패")
+                with col_del:
+                    if st.button("삭제", use_container_width=True, key="btn_del_snap"):
+                        snap_info = options[chosen_label]
+                        ok, msg = history.delete_snapshot(snap_info["path"], snap_info["sha"])
+                        if ok:
+                            st.session_state.snapshot_list = [
+                                s for s in snaps if s["filename"] != snap_info["filename"]
+                            ]
+                            st.success("삭제 완료")
+                            st.rerun()
+                        else:
+                            st.error(msg)
+
+                if "confirm_delete_all" not in st.session_state:
+                    st.session_state.confirm_delete_all = False
+
+                if not st.session_state.confirm_delete_all:
+                    if st.button("🗑 전체 삭제", use_container_width=True, key="btn_del_all"):
+                        st.session_state.confirm_delete_all = True
                         st.rerun()
-                with c2:
-                    if st.button("취소", use_container_width=True, key="btn_del_all_cancel"):
-                        st.session_state.confirm_delete_all = False
-                        st.rerun()
+                else:
+                    st.warning(f"⚠️ 저장된 리포트 {len(snaps)}개를 모두 삭제합니다.")
+                    c1, c2 = st.columns(2)
+                    with c1:
+                        if st.button("확인", use_container_width=True, key="btn_del_all_confirm"):
+                            with st.spinner("삭제 중..."):
+                                ok_cnt, fail_cnt = history.delete_all_snapshots()
+                            st.session_state.snapshot_list = []
+                            st.session_state.snapshots_loaded = False
+                            st.session_state.confirm_delete_all = False
+                            st.success(f"✅ {ok_cnt}개 삭제 완료" + (f" ({fail_cnt}개 실패)" if fail_cnt else ""))
+                            st.rerun()
+                    with c2:
+                        if st.button("취소", use_container_width=True, key="btn_del_all_cancel"):
+                            st.session_state.confirm_delete_all = False
+                            st.rerun()
 
     st.divider()
     next_run = scheduler.get_next_run()
