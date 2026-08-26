@@ -440,7 +440,16 @@ def generate_report(data: dict, days: int = 7, save_dir: str = "reports") -> tup
   <title>PaperBox Insights — 주간 거래처 분석 리포트</title>
 </head>
 <body style="margin:0;padding:0;background:{BACKGROUND};font-family:'Segoe UI',Arial,sans-serif;color:{TEXT};">
-  <div style="max-width:900px;margin:24px auto;background:{SURFACE};
+  <div style="max-width:900px;margin:24px auto;">
+    <div style="padding:10px 4px 8px 4px;font-size:13px;color:{MUTED};">
+      분석 앱 접속:&nbsp;
+      <a href="https://paperbox-insights-ramen.streamlit.app"
+         style="color:{PRIMARY_CONTAINER};text-decoration:none;font-weight:600;">
+        https://paperbox-insights-ramen.streamlit.app
+      </a>
+    </div>
+  </div>
+  <div style="max-width:900px;margin:0 auto;background:{SURFACE};
        border-radius:8px;box-shadow:0 2px 12px rgba(0,0,0,0.08);overflow:hidden;">
     {head}
     <div style="padding:28px 32px;">
