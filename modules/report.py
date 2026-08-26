@@ -143,7 +143,7 @@ def _build_financials_section(data: dict) -> str:
             rows.append(
                 f"<tr>"
                 f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};font-weight:600;">{company}</td>'
-                f'<td colspan="5" style="padding:10px 14px;border-bottom:1px solid {BORDER};'
+                f'<td colspan="7" style="padding:10px 14px;border-bottom:1px solid {BORDER};'
                 f'color:{MUTED};font-style:italic;">재무 데이터 없음</td>'
                 f"</tr>"
             )
@@ -155,8 +155,10 @@ def _build_financials_section(data: dict) -> str:
         op_cur = fin.get("영업이익", {}).get("current") if isinstance(fin.get("영업이익"), dict) else None
         op_pre = fin.get("영업이익", {}).get("previous") if isinstance(fin.get("영업이익"), dict) else None
 
-        pct_str = _pct_change(rev_cur, rev_pre)
-        pct_col = _pct_color(rev_cur, rev_pre)
+        rev_pct_str = _pct_change(rev_cur, rev_pre)
+        rev_pct_col = _pct_color(rev_cur, rev_pre)
+        op_pct_str  = _pct_change(op_cur, op_pre)
+        op_pct_col  = _pct_color(op_cur, op_pre)
         margin = _op_margin(rev_cur, op_cur)
 
         rows.append(
@@ -164,9 +166,10 @@ def _build_financials_section(data: dict) -> str:
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};font-weight:600;">{company}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{MUTED};">{period}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};">{_fmt_억(rev_cur)}</td>'
+            f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{rev_pct_col};font-weight:600;">{rev_pct_str}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};">{_fmt_억(op_cur)}</td>'
+            f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{op_pct_col};font-weight:600;">{op_pct_str}</td>'
             f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};">{margin}</td>'
-            f'<td style="padding:10px 14px;border-bottom:1px solid {BORDER};color:{pct_col};font-weight:600;">{pct_str}</td>'
             f"</tr>"
         )
 
@@ -193,9 +196,10 @@ def _build_financials_section(data: dict) -> str:
         <th style="padding:10px 14px;text-align:left;">거래처</th>
         <th style="padding:10px 14px;text-align:left;">기간</th>
         <th style="padding:10px 14px;text-align:right;">매출액 (당기)</th>
+        <th style="padding:10px 14px;text-align:right;">매출액 증가율 (전기대비)</th>
         <th style="padding:10px 14px;text-align:right;">영업이익 (당기)</th>
+        <th style="padding:10px 14px;text-align:right;">영업이익 증가율 (전기대비)</th>
         <th style="padding:10px 14px;text-align:right;">영업이익률</th>
-        <th style="padding:10px 14px;text-align:right;">전기대비 증감률</th>
       </tr>
     </thead>
     <tbody>
