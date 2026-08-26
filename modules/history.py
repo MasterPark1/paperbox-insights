@@ -3,9 +3,15 @@ import json
 import base64
 import requests
 import os
-from datetime import datetime
+import time
+from datetime import datetime, timedelta, timezone
 
 import streamlit as st
+
+KST = timezone(timedelta(hours=9))
+
+def _now_kst() -> datetime:
+    return datetime.now(KST)
 
 _GITHUB_REPO = "MasterPark1/paperbox-insights"
 _GITHUB_BRANCH = "main"
@@ -78,12 +84,12 @@ def save_snapshot(data: dict, label: str = "") -> tuple[bool, str]:
     if not token:
         return False, "GitHub 토큰이 없어 저장하지 못했습니다."
 
-    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+    ts = _now_kst().strftime("%Y%m%d_%H%M%S")
     filename = f"{ts}.json"
     path = f"{_HISTORY_DIR}/{filename}"
 
     snapshot = {
-        "saved_at": datetime.now().isoformat(timespec="seconds"),
+        "saved_at": _now_kst().isoformat(timespec="seconds"),
         "label": label or ts,
         "data": _slim_data(data),
     }
@@ -119,8 +125,9 @@ def list_snapshots() -> list[dict]:
         return []
 
     url = f"https://api.github.com/repos/{_GITHUB_REPO}/contents/{_HISTORY_DIR}"
-    r = requests.get(url, headers=_headers(),
-                     params={"ref": _GITHUB_BRANCH}, timeout=15)
+    # 캐시 무효화를 위해 현재 타임스탬프를 파라미터로 추가
+    r = requests.get(url, headers={**_headers(), "Cache-Control": "no-cache"},
+                     params={"ref": _GITHUB_BRANCH, "_ts": int(time.time())}, timeout=15)
     if r.status_code == 404:
         return []
     if r.status_code != 200:

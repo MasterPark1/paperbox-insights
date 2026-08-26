@@ -192,7 +192,7 @@ with st.sidebar:
 
     # ── 이전 리포트 불러오기 ──
     st.divider()
-    st.markdown('<div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.85);margin-bottom:6px">📂 이전 리포트 불러오기</div>', unsafe_allow_html=True)
+    st.markdown('<div style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.85);margin-bottom:6px">📂 이전 분석결과 불러오기</div>', unsafe_allow_html=True)
 
     if "snapshots_loaded" not in st.session_state:
         st.session_state.snapshots_loaded = False
