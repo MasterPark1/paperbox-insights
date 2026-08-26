@@ -124,25 +124,31 @@ def list_snapshots() -> tuple[list[dict], str]:
     if not token:
         return [], "GitHub 토큰이 설정되지 않았습니다. Streamlit Secrets에 GITHUB_TOKEN을 추가하세요."
 
-    url = f"https://api.github.com/repos/{_GITHUB_REPO}/contents/{_HISTORY_DIR}"
     try:
-        r = requests.get(url, headers={**_headers(), "Cache-Control": "no-cache"},
-                         params={"ref": _GITHUB_BRANCH, "_ts": int(time.time())}, timeout=15)
+        # 1단계: 최신 커밋 SHA 조회 (캐시 우회)
+        ref_url = f"https://api.github.com/repos/{_GITHUB_REPO}/git/refs/heads/{_GITHUB_BRANCH}"
+        ref_r = requests.get(ref_url, headers=_headers(), timeout=15)
+        if ref_r.status_code == 401:
+            return [], "GitHub 토큰 인증 실패. 토큰을 확인하세요."
+        if ref_r.status_code != 200:
+            return [], f"GitHub API 오류 ({ref_r.status_code})"
+        commit_sha = ref_r.json()["object"]["sha"]
+
+        # 2단계: Git Trees API로 파일 목록 조회 (캐시 영향 없음)
+        tree_url = f"https://api.github.com/repos/{_GITHUB_REPO}/git/trees/{commit_sha}"
+        tree_r = requests.get(tree_url, headers=_headers(),
+                              params={"recursive": "1"}, timeout=15)
+        if tree_r.status_code != 200:
+            return [], f"트리 조회 실패 ({tree_r.status_code})"
     except Exception as e:
         return [], f"네트워크 오류: {e}"
 
-    if r.status_code == 404:
-        return [], ""
-    if r.status_code == 401:
-        return [], "GitHub 토큰 인증 실패. 토큰을 확인하세요."
-    if r.status_code != 200:
-        return [], f"GitHub API 오류 ({r.status_code})"
-
     files = []
-    for item in r.json():
-        if not item.get("name", "").endswith(".json"):
+    for item in tree_r.json().get("tree", []):
+        path = item.get("path", "")
+        if not path.startswith(_HISTORY_DIR + "/") or not path.endswith(".json"):
             continue
-        name = item["name"]
+        name = path.split("/")[-1]
         try:
             dt = datetime.strptime(name.replace(".json", ""), "%Y%m%d_%H%M%S")
             display = dt.strftime("%Y-%m-%d %H:%M:%S")
@@ -150,7 +156,7 @@ def list_snapshots() -> tuple[list[dict], str]:
             display = name
         files.append({
             "filename": name,
-            "path": item["path"],
+            "path": path,
             "sha": item.get("sha", ""),
             "display": display,
         })
