@@ -1,0 +1,970 @@
+{
+  "saved_at": "2026-11-30T10:56:10+09:00",
+  "label": "20261130_105610",
+  "data": {
+    "financials": {
+      "오뚜기": {
+        "period": "2026년 3분기",
+        "reprt_code": "11014",
+        "bsns_year": "2026",
+        "매출액": {
+          "current": 977071715676,
+          "previous": 955537738829
+        },
+        "영업이익": {
+          "current": 36262121407,
+          "previous": 55337551539
+        },
+        "법인세차감전순이익": {
+          "current": 29323365025,
+          "previous": 41409074208
+        },
+        "당기순이익": {
+          "current": 18216298446,
+          "previous": 31987636686
+        }
+      },
+      "삼양식품": {
+        "period": "2026년 3분기",
+        "reprt_code": "11014",
+        "bsns_year": "2026",
+        "매출액": {
+          "current": 791845162805,
+          "previous": 632015696590
+        },
+        "영업이익": {
+          "current": 196176543707,
+          "previous": 130899734461
+        },
+        "법인세차감전순이익": {
+          "current": 127366944771,
+          "previous": 138013094681
+        },
+        "당기순이익": {
+          "current": 89240112913,
+          "previous": 110016558928
+        }
+      },
+      "농심": {
+        "period": "2026년 3분기",
+        "reprt_code": "11014",
+        "bsns_year": "2026",
+        "매출액": {
+          "current": 929570363140,
+          "previous": 871156324854
+        },
+        "영업이익": {
+          "current": 49726145782,
+          "previous": 54375550192
+        },
+        "법인세차감전순이익": {
+          "current": 42140183977,
+          "previous": 60955521928
+        },
+        "당기순이익": {
+          "current": 29721311193,
+          "previous": 50614435034
+        }
+      },
+      "팔도": null
+    },
+    "ottogi_ramen_detail": {
+      "financials": {
+        "자산": 483553348,
+        "부채": 133908909,
+        "자본": 349644439,
+        "매출액": 497519394,
+        "분기순이익": 11885202,
+        "단위": "천원",
+        "period": "2026년 연간"
+      },
+      "overview_paragraphs": [
+        "□ 오뚜기라면(주) 2026년 당분기 매출액은 4,975억원으로 전년 동기 5,031억원 대비 1.11% 감소했으며, 분기순이익은 11,885백만원으로 전년 동기 18,910백만원 대비 37.15% 감소했습니다. K-라면의 글로벌 인기에 힘입어 아시아, 미국, 유럽 등 다양한 해외 시장에 특화된 수출용 라면 개발에도 박차를 가하고 있으며, 각 국가별 특성에 맞춘 맞춤형 전략을 통해 지속적인 성장을 이루고자 노력하고 있습니다."
+      ],
+      "report_nm": "분기보고서 (2026.09)",
+      "period": "2026년 연간"
+    },
+    "insights": {
+      "오뚜기": {
+        "order_forecast": "분석 실패",
+        "risks": [],
+        "opportunities": [],
+        "strategy": "",
+        "priority": "C"
+      },
+      "삼양식품": {
+        "order_forecast": "분석 실패",
+        "risks": [],
+        "opportunities": [],
+        "strategy": "",
+        "priority": "C"
+      },
+      "농심": {
+        "order_forecast": "분석 실패",
+        "risks": [],
+        "opportunities": [],
+        "strategy": "",
+        "priority": "C"
+      },
+      "팔도": {
+        "order_forecast": "분석 실패",
+        "risks": [],
+        "opportunities": [],
+        "strategy": "",
+        "priority": "C"
+      }
+    },
+    "financial_comment": "재무 분석에 실패했습니다.",
+    "news_analysis": {
+      "오뚜기": {
+        "summary": "분석 실패",
+        "sentiment": "중립",
+        "impact": "",
+        "top_issues": [],
+        "importance": "보통"
+      },
+      "삼양식품": {
+        "summary": "분석 실패",
+        "sentiment": "중립",
+        "impact": "",
+        "top_issues": [],
+        "importance": "보통"
+      },
+      "농심": {
+        "summary": "분석 실패",
+        "sentiment": "중립",
+        "impact": "",
+        "top_issues": [],
+        "importance": "보통"
+      },
+      "팔도": {
+        "summary": "분석 실패",
+        "sentiment": "중립",
+        "impact": "",
+        "top_issues": [],
+        "importance": "보통"
+      }
+    },
+    "disclosure_analysis": {
+      "오뚜기": {
+        "summary": "분석 실패",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "삼양식품": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "농심": {
+        "summary": "분석 실패",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      },
+      "팔도": {
+        "summary": "공시 데이터 없음",
+        "impact": "",
+        "grade": "중",
+        "special_notes": ""
+      }
+    },
+    "news": {
+      "오뚜기": [
+        {
+          "title": "오뚜기, 땅콩에 초코·녹차 더한 '땅콩 스프레드' 2종 출시",
+          "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74810",
+          "pubDate": "2026-11-30T10:54:00+09:00"
+        },
+        {
+          "title": "오뚜기 식품안전과학연구소, 식약처장 표창 수상",
+          "link": "http://www.bokuennews.com/news/article.html?no=287949",
+          "pubDate": "2026-11-30T10:54:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 풍미 더한 '땅콩 스프레드' 2종 출시",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=142037",
+          "pubDate": "2026-11-30T10:52:00+09:00"
+        },
+        {
+          "title": "오뚜기, 세계로마트와 지역 상생…'판매액 1%' 물품 기부",
+          "link": "https://www.news2day.co.kr/article/20261130500095",
+          "pubDate": "2026-11-30T10:42:00+09:00"
+        },
+        {
+          "title": "오뚜기 ‘초코·녹차땅콩 스프레드’ 2종 출시",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261130103922936418ef25b590_30",
+          "pubDate": "2026-11-30T10:40:00+09:00"
+        },
+        {
+          "title": "[식음료 Pick] 스프레드 신제품·겨울 한정판 선봬",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212234",
+          "pubDate": "2026-11-30T10:40:00+09:00"
+        },
+        {
+          "title": "식품업계 '상생협력 모범사례'로 선정·'초간편 시리즈'로 혁신제품상 ...",
+          "link": "http://www.wsobi.com/news/articleView.html?idxno=322803",
+          "pubDate": "2026-11-30T10:20:00+09:00"
+        },
+        {
+          "title": "고소함에 초코·녹차까지… 오뚜기, 땅콩 스프레드 2종 출시",
+          "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24068",
+          "pubDate": "2026-11-30T10:16:00+09:00"
+        },
+        {
+          "title": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙프라이...",
+          "link": "http://www.dailypop.kr/news/articleView.html?idxno=105161",
+          "pubDate": "2026-11-30T10:16:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 활용한 땅콩 스프레드 2종 출시",
+          "link": "https://idsn.co.kr/news/view/1065575438685341",
+          "pubDate": "2026-11-30T10:12:00+09:00"
+        },
+        {
+          "title": "[데이터 뉴스룸] 식품업체 50곳 매출 1조 원 넘게 증가…삼양식품·농심...",
+          "link": "https://www.greened.kr/news/articleView.html?idxno=355882",
+          "pubDate": "2026-11-30T10:10:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 땅콩 스프레드 2종 출시",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=305075",
+          "pubDate": "2026-11-30T10:06:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 더한 '땅콩 스프레드' 2종 출시",
+          "link": "http://www.newsdream.kr/news/articleView.html?idxno=123260",
+          "pubDate": "2026-11-30T10:02:00+09:00"
+        },
+        {
+          "title": "[오늘의식탁] CJ제일제당ㆍ대상ㆍ롯데웰푸드ㆍ오뚜기ㆍ남양유업ㆍ파리...",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611300934130060136",
+          "pubDate": "2026-11-30T09:42:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 더한 땅콩 스프레드 2종 선봬",
+          "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=5948",
+          "pubDate": "2026-11-30T09:36:00+09:00"
+        },
+        {
+          "title": "\"달콤한 초코부터 쌉싸름한 녹차까지\" 오뚜기, 땅콩 스프레드 선봬",
+          "link": "https://n.news.naver.com/mnews/article/003/0014352376?sid=103",
+          "pubDate": "2026-11-30T09:27:00+09:00"
+        },
+        {
+          "title": "오뚜기, '땅콩 스프레드' 출시→샘표, '김치앳홈' 美 크로거 입점",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=785816",
+          "pubDate": "2026-11-30T09:20:00+09:00"
+        },
+        {
+          "title": "오뚜기, 땅콩에 초코·녹차 입힌 스프레드 2종 출시",
+          "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282448",
+          "pubDate": "2026-11-30T09:16:00+09:00"
+        },
+        {
+          "title": "[유통갤러리] 롯데, 그룹 채용박람회 ‘롯데 잡카페’ 개최 外",
+          "link": "https://theviewers.co.kr/View.aspx?No=4334950",
+          "pubDate": "2026-11-30T08:54:00+09:00"
+        },
+        {
+          "title": "오뚜기, 초코·녹차 풍미 더한 '땅콩 스프레드' 2종 출시",
+          "link": "https://n.news.naver.com/mnews/article/421/0009316683?sid=101",
+          "pubDate": "2026-11-30T08:46:00+09:00"
+        },
+        {
+          "title": "롯데마트, ‘자개·일월오봉도’ 입힌 K라면",
+          "link": "https://n.news.naver.com/mnews/article/081/0003704287?sid=101",
+          "pubDate": "2026-11-30T05:05:00+09:00"
+        },
+        {
+          "title": "[요즘신상] 크리스마스 기다리는 재미 더했다… 오리온·오뚜기·맥도날...",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3453097",
+          "pubDate": "2026-11-29T18:08:00+09:00"
+        },
+        {
+          "title": "식지 않는 K라면 인기에 공장 풀가동… 수출 기지도 늘린다",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611244?sid=101",
+          "pubDate": "2026-11-29T18:05:00+09:00"
+        },
+        {
+          "title": "한정판·콜라보 상품 쏟아진다… 식품업계, 연말 특수 정조준",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611245?sid=101",
+          "pubDate": "2026-11-29T18:05:00+09:00"
+        },
+        {
+          "title": "[오뚜기] 오뚜기함태호재단 AI 심포지엄에 1,300명 참여…국내산 돌김자...",
+          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2382189",
+          "pubDate": "2026-11-29T17:42:00+09:00"
+        },
+        {
+          "title": "식비 많이 나간다 했더니…올해 라면·햇반·피자·커피 줄줄이 올랐다",
+          "link": "https://www.ajunews.com/view/20261129155710893",
+          "pubDate": "2026-11-29T16:06:00+09:00"
+        },
+        {
+          "title": "K라면 열풍에 공장 풀가동…라면업계, 수출 기지 확충 속도",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611200?sid=101",
+          "pubDate": "2026-11-29T14:27:00+09:00"
+        },
+        {
+          "title": "크리스마스·연말 특수 정조준.. 식품·프랜차이즈업계, 소비 진작 총력...",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611201?sid=101",
+          "pubDate": "2026-11-29T14:27:00+09:00"
+        },
+        {
+          "title": "이번에도 해외가 '효자'…식품업계 3분기 실적 견인한 K-푸드",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904765",
+          "pubDate": "2026-11-29T12:00:00+09:00"
+        },
+        {
+          "title": "스몰 럭셔리라더니 정말 깨알만큼 넣었네…고급 과자의 씁쓸한 반전[맛...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005849140?sid=103",
+          "pubDate": "2026-11-29T08:59:00+09:00"
+        },
+        {
+          "title": "“까르보나라에 사골을?” 첫입엔 사리곰탕, 절반쯤 먹으니 김치 생각[...",
+          "link": "https://n.news.naver.com/mnews/article/018/0006416945?sid=101",
+          "pubDate": "2026-11-29T08:59:00+09:00"
+        },
+        {
+          "title": "[이번주 신제품] 허니버터칩이 매워졌다고?…라면·케이크는 성탄절 준...",
+          "link": "https://www.newstree.kr/newsView/ntr202611270014",
+          "pubDate": "2026-11-27T14:28:00+09:00"
+        },
+        {
+          "title": "가천대, 가천멘토 직무부트 동아리 성과평가경진대회",
+          "link": "https://dhnews.co.kr/news/view/1065579200033633",
+          "pubDate": "2026-11-27T11:16:00+09:00"
+        },
+        {
+          "title": "원재료서 라면·식자재까지…공정위 ‘전방위 칼날’에 꽁꽁 언 식품업...",
+          "link": "https://www.fntimes.com/html/view.php?ud=202611271042447689923defd0cc_18",
+          "pubDate": "2026-11-27T11:08:00+09:00"
+        },
+        {
+          "title": "오뚜기, 해외 매출 두 자릿수 성장에도 수익성·안전관리 과제 부각",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=141831",
+          "pubDate": "2026-11-27T11:02:00+09:00"
+        },
+        {
+          "title": "가천대, 가천멘토 직무부트 동아리 성과평가경진대회 개최",
+          "link": "https://news.unn.net/news/articleView.html?idxno=601581",
+          "pubDate": "2026-11-27T10:38:00+09:00"
+        },
+        {
+          "title": "[분석] 농심의 사업다각화 전략 ··· 얻은 것과 잃은 것",
+          "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211012",
+          "pubDate": "2026-11-27T08:00:00+09:00"
+        },
+        {
+          "title": "\"제품력에 고객 레시피 더해지니…시간 지날수록 더 잘 팔린다\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014348445?sid=101",
+          "pubDate": "2026-11-27T06:00:00+09:00"
+        },
+        {
+          "title": "오뚜기, 해외 사업 성장세 지속…국내외 생산 거점 강화",
+          "link": "http://www.lkp.news/news/articleView.html?idxno=86522",
+          "pubDate": "2026-11-26T17:14:00+09:00"
+        }
+      ],
+      "삼양식품": [
+        {
+          "title": "[그래픽] 국내 주요 식품사 이익잉여금 추이",
+          "link": "https://www.ceoscoredaily.com/page/view/2026113010444958507",
+          "pubDate": "2026-11-30T10:48:00+09:00"
+        },
+        {
+          "title": "지재처, 연공서열 깬 파격 인사...비고시 출신 2명 서기관 특진",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611525?sid=102",
+          "pubDate": "2026-11-30T10:36:00+09:00"
+        },
+        {
+          "title": "지식재산처, 성과 낸 직원 2명 파격 승진…사무관 7·8년 만에→서기관",
+          "link": "https://n.news.naver.com/mnews/article/421/0009316981?sid=102",
+          "pubDate": "2026-11-30T10:16:00+09:00"
+        },
+        {
+          "title": "지식재산처, 성과로 뽑은 '젊은 서기관' 탄생…연공서열 깬 파격 인사",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491196?sid=102",
+          "pubDate": "2026-11-30T10:13:00+09:00"
+        },
+        {
+          "title": "[데이터 뉴스룸] 식품업체 50곳 매출 1조 원 넘게 증가…삼양식품·농심...",
+          "link": "https://www.greened.kr/news/articleView.html?idxno=355882",
+          "pubDate": "2026-11-30T10:10:00+09:00"
+        },
+        {
+          "title": "CNN 다큐 나온 잡채·파전… 외국인 65% “韓콘텐츠 보고 한식에 관심”...",
+          "link": "https://n.news.naver.com/mnews/article/021/0002836394?sid=102",
+          "pubDate": "2026-11-30T09:33:00+09:00"
+        },
+        {
+          "title": "증시 급락에 '황제주' 14개→4개…SK하이닉스도 100만원 위태",
+          "link": "http://www.kjdaily.com/article.php?aid=1795997448693875276",
+          "pubDate": "2026-11-30T09:12:00+09:00"
+        },
+        {
+          "title": "한미반도체·에코프로, 공매도 잔고 비중 1위",
+          "link": "http://www.kjdaily.com/article.php?aid=1795997293693874276",
+          "pubDate": "2026-11-30T09:10:00+09:00"
+        },
+        {
+          "title": "황제주가 실종됐다…SK하이닉스도 100만 원 위태 [마켓시그널]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004687435?sid=101",
+          "pubDate": "2026-11-30T07:00:00+09:00"
+        },
+        {
+          "title": "CJ제일제당, 식품사 중 이익잉여금 감소 폭 최대…2년 새 1조 넘게 줄었...",
+          "link": "https://www.ceoscoredaily.com/page/view/2026112714134074065",
+          "pubDate": "2026-11-30T07:00:00+09:00"
+        },
+        {
+          "title": "300만원 바라보던 SK하이닉스마저…'황제주' 투자한 개미들 한숨",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611338?sid=101",
+          "pubDate": "2026-11-30T05:01:00+09:00"
+        },
+        {
+          "title": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
+          "link": "https://n.news.naver.com/mnews/article/009/0005770621?sid=103",
+          "pubDate": "2026-11-29T22:34:00+09:00"
+        },
+        {
+          "title": "'100만원 이상' 황제주 14개→4개⋯하이닉스도 위태",
+          "link": "https://n.news.naver.com/mnews/article/031/0001079388?sid=101",
+          "pubDate": "2026-11-29T20:50:00+09:00"
+        },
+        {
+          "title": "삼양식품, 중소기업 제품구매 확대… '올해의 상생기업' 장관 표창",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363406",
+          "pubDate": "2026-11-29T18:56:00+09:00"
+        },
+        {
+          "title": "'100만원 이상' 황제주, 14개 중 10개 무너졌다",
+          "link": "https://n.news.naver.com/mnews/article/654/0000214035?sid=101",
+          "pubDate": "2026-11-29T18:53:00+09:00"
+        },
+        {
+          "title": "식품주 어디까지 오르나…풀무원·대상·삼양사도 매수 봇물",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509336",
+          "pubDate": "2026-11-29T18:24:00+09:00"
+        },
+        {
+          "title": "[단독] 돈 되는 건 몽땅 베낀다…중국서 만든 'K짝퉁' 급기야",
+          "link": "https://n.news.naver.com/mnews/article/015/0005359613?sid=105",
+          "pubDate": "2026-11-29T18:24:00+09:00"
+        },
+        {
+          "title": "식지 않는 K라면 인기에 공장 풀가동… 수출 기지도 늘린다",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611244?sid=101",
+          "pubDate": "2026-11-29T18:05:00+09:00"
+        },
+        {
+          "title": "코스피 황제주 14개에서 4개로 급감…SK하이닉스마저 왕좌에서 내려오나...",
+          "link": "http://coinreaders.com/274336",
+          "pubDate": "2026-11-29T17:34:00+09:00"
+        },
+        {
+          "title": "반도체 성과급 70조 풀려도…고용·증시 '이중 벽'에 체감은 먼발치",
+          "link": "http://www.newstomato.com/ReadNews.aspx?no=1322274&inflow=N",
+          "pubDate": "2026-11-29T17:16:00+09:00"
+        },
+        {
+          "title": "K푸드 글로벌 성장거점 '중남미' 뜬다",
+          "link": "https://n.news.naver.com/mnews/article/009/0005770491?sid=103",
+          "pubDate": "2026-11-29T16:56:00+09:00"
+        },
+        {
+          "title": "[삼촌설] 라면",
+          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092397",
+          "pubDate": "2026-11-29T15:52:00+09:00"
+        },
+        {
+          "title": "K라면 열풍에 공장 풀가동…라면업계, 수출 기지 확충 속도",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611200?sid=101",
+          "pubDate": "2026-11-29T14:27:00+09:00"
+        },
+        {
+          "title": "이번에도 해외가 '효자'…식품업계 3분기 실적 견인한 K-푸드",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904765",
+          "pubDate": "2026-11-29T12:00:00+09:00"
+        },
+        {
+          "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '생생겨울 할...",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202611270279",
+          "pubDate": "2026-11-29T00:02:00+09:00"
+        },
+        {
+          "title": "삼양식품, '중소기업 상생협력'으로 올해의 상생기업상 영예…\"공정거래...",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=153450",
+          "pubDate": "2026-11-28T14:48:00+09:00"
+        },
+        {
+          "title": "삼양식품, 올해의 상생기업 '중소벤처기업부 장관 표창' 수상",
+          "link": "http://www.newsbrite.net/news/articleView.html?idxno=201821",
+          "pubDate": "2026-11-28T01:54:00+09:00"
+        },
+        {
+          "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '할인전 가볼...",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202611270276",
+          "pubDate": "2026-11-28T00:02:00+09:00"
+        },
+        {
+          "title": "삼양식품, 중소기업 매입 확대 성과로 '올해의 상생기업' 선정",
+          "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55287",
+          "pubDate": "2026-11-27T22:36:00+09:00"
+        },
+        {
+          "title": "딱 7일만 파격 할인…롯데마트서 최대 40% 할인하는 '특가 식품'",
+          "link": "https://www.wikitree.co.kr/articles/1177886",
+          "pubDate": "2026-11-27T18:10:00+09:00"
+        },
+        {
+          "title": "삼양식품, '올해의 상생기업' 중기부 장관 표창",
+          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=668990",
+          "pubDate": "2026-11-27T17:26:00+09:00"
+        },
+        {
+          "title": "벌금 납부를 위해 주식 내놓은 오너가 주식…삼양식품 승계구도 '변수'...",
+          "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525700",
+          "pubDate": "2026-11-27T17:06:00+09:00"
+        },
+        {
+          "title": "삼양식품, 해외 판매가 이끈 분기 최대 실적…중국 이어 베트남에 공장",
+          "link": "http://www.lkp.news/news/articleView.html?idxno=86574",
+          "pubDate": "2026-11-27T16:38:00+09:00"
+        },
+        {
+          "title": "삼양식품, 중소기업 매입액 4년 새 169% 늘려…올해의 상생기업 선정",
+          "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=214931",
+          "pubDate": "2026-11-27T16:06:00+09:00"
+        },
+        {
+          "title": "삼양식품, 중기부 장관 표창…'2026 올해의 상생기업' 선정",
+          "link": "https://n.news.naver.com/mnews/article/119/0003160336?sid=101",
+          "pubDate": "2026-11-27T15:31:00+09:00"
+        },
+        {
+          "title": "삼양식품, 올해의 상생기업 선정…중기부 장관표창",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2122860",
+          "pubDate": "2026-11-27T15:08:00+09:00"
+        },
+        {
+          "title": "LG생활건강·삼양식품, 동반성장 공로로 총리·중기부 장관 표창",
+          "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63528",
+          "pubDate": "2026-11-27T15:02:00+09:00"
+        },
+        {
+          "title": "삼양식품, 2026 올해의 상생기업 선정… 중기부 장관 표창장 수상",
+          "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45731",
+          "pubDate": "2026-11-27T14:02:00+09:00"
+        },
+        {
+          "title": "삼양식품, 협력사 거래 확대···동반성장 결실",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=268115",
+          "pubDate": "2026-11-27T11:08:00+09:00"
+        },
+        {
+          "title": "해외서 불티나게 팔리더니 국내서도 난리…지방 도시들까지 들썩이는 이...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005848532?sid=103",
+          "pubDate": "2026-11-27T07:02:00+09:00"
+        },
+        {
+          "title": "삼양식품 중남미서 불닭 판로 넓히는데, 현지 터줏대감 일본 회사의 '수...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453051",
+          "pubDate": "2026-11-26T17:04:00+09:00"
+        },
+        {
+          "title": "美 관세 15% 상한…K-뷰티·푸드, 가격경쟁력 확보 시장 확대 기대",
+          "link": "https://n.news.naver.com/mnews/article/003/0014347777?sid=101",
+          "pubDate": "2026-11-26T15:42:00+09:00"
+        },
+        {
+          "title": "美 15% 관세에 갈리는 셈법…K뷰티는 국내 생산, K푸드는 각자도생",
+          "link": "https://www.newspim.com/news/view/20261126000491",
+          "pubDate": "2026-11-26T14:03:00+09:00"
+        },
+        {
+          "title": "세계가 눈 뜬 K라면 맛…“공장 모자랄 판” 난리에 결국",
+          "link": "https://n.news.naver.com/mnews/article/025/0003568039?sid=101",
+          "pubDate": "2026-11-26T05:00:00+09:00"
+        },
+        {
+          "title": "농심 '국내공장', 삼양 '현지생산'… K라면 두 갈래 수출 전략",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261126010010055",
+          "pubDate": "2026-11-25T18:18:00+09:00"
+        },
+        {
+          "title": "삼양식품, 캐나다 법인 설립 이어 현지 인력 채용…북미 공략 확대",
+          "link": "https://www.etoday.co.kr/news/view/2652943",
+          "pubDate": "2026-11-25T16:48:00+09:00"
+        },
+        {
+          "title": "[거래소 기관] 아모레퍼시픽·삼양식품 '왕성한 식욕'... K뷰티·K푸드 다...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508010",
+          "pubDate": "2026-11-25T16:08:00+09:00"
+        },
+        {
+          "title": "삼양식품 131만3000원…장중 고가에 8000원 차",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=240883",
+          "pubDate": "2026-11-25T14:34:00+09:00"
+        },
+        {
+          "title": "삼양·농심, 중국 라면 시장 점유율 6·7위…수입액 80% 장악",
+          "link": "http://www.newslock.co.kr/news/articleView.html?idxno=140916",
+          "pubDate": "2026-11-25T13:32:00+09:00"
+        },
+        {
+          "title": "라면 2026년 11월 브랜드평판...신라면, 불닭볶음면, 짜파게티 順",
+          "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230075",
+          "pubDate": "2026-11-25T12:44:00+09:00"
+        }
+      ],
+      "농심": [
+        {
+          "title": "변상일, 농심신라면배 4연승 질주…한국 바둑 우승 경쟁 청신호",
+          "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159592",
+          "pubDate": "2026-11-30T10:50:00+09:00"
+        },
+        {
+          "title": "[PMGC 2026] 그룹스테이지 1일차 경기서 농심 5위",
+          "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408280",
+          "pubDate": "2026-11-30T10:40:00+09:00"
+        },
+        {
+          "title": "더 강해진 변상일 9단, 농심신라면배 4연승 질주…이치리키 꺾고 중국 ...",
+          "link": "http://www.queen.co.kr/news/articleView.html?idxno=467105",
+          "pubDate": "2026-11-30T10:36:00+09:00"
+        },
+        {
+          "title": "[데이터 뉴스룸] 식품업체 50곳 매출 1조 원 넘게 증가…삼양식품·농심...",
+          "link": "https://www.greened.kr/news/articleView.html?idxno=355882",
+          "pubDate": "2026-11-30T10:10:00+09:00"
+        },
+        {
+          "title": "팀 플래시, 70점으로 그룹 그린 1일 차 1위…농심 5위·키움 DRX 11위 (202...",
+          "link": "https://m.sports.naver.com/esports/article/311/0002085289",
+          "pubDate": "2026-11-30T08:34:00+09:00"
+        },
+        {
+          "title": "브레이크 없는 변상일, 농심배 4연승 “부담감 많이 내려놓게 돼”",
+          "link": "https://m.sports.naver.com/general/article/396/0000762328",
+          "pubDate": "2026-11-30T07:26:00+09:00"
+        },
+        {
+          "title": "[Issue+] 2026 대한민국 농식품 ESG 경영대상",
+          "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332740",
+          "pubDate": "2026-11-30T07:00:00+09:00"
+        },
+        {
+          "title": "농심신라면배 4연승 변상일, \"준비한 포석 덕분에 초반부터 잘 풀렸다\"",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289280",
+          "pubDate": "2026-11-30T06:52:00+09:00"
+        },
+        {
+          "title": "'초반부터 잘 풀리는' 변상일, 바둑대표팀 공동 연구의 결실",
+          "link": "https://m.sports.naver.com/general/article/001/0016470071",
+          "pubDate": "2026-11-30T06:43:00+09:00"
+        },
+        {
+          "title": "[요즘신상] 겨울용 비빔면에 해물·어묵 신라면, 돌아온 볶음너구리까지...",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3453129",
+          "pubDate": "2026-11-30T06:02:00+09:00"
+        },
+        {
+          "title": "해외 공항에 K-푸드 '황금 상권' 구축…\"집객력·소비력 갖춰\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016470048?sid=101",
+          "pubDate": "2026-11-30T06:01:00+09:00"
+        },
+        {
+          "title": "변상일 9단, 이치리키 료 9단 완파하며 농심신라면배 4연승 질주…\"최근...",
+          "link": "https://m.sports.naver.com/general/article/472/0000042666",
+          "pubDate": "2026-11-30T04:59:00+09:00"
+        },
+        {
+          "title": "[PMGC] 농심, 그린조 5위로 파이널행 재정조준…KRX는 생존 기로",
+          "link": "https://www.apnews.kr/news/articleView.html?idxno=3053682",
+          "pubDate": "2026-11-30T03:24:00+09:00"
+        },
+        {
+          "title": "[르포] 농심 첫 수출 전문 부산 녹산 공장 | 인도·중동에서도 신라면 '...",
+          "link": "https://economychosun.com/site/data/html_dir/2026/11/23/2026112300024.html",
+          "pubDate": "2026-11-30T01:50:00+09:00"
+        },
+        {
+          "title": "변상일, 농심신라면배 본선 7국서 일본 이치리키에 160수 불계승...와일...",
+          "link": "https://m.sports.naver.com/general/article/425/0000215506",
+          "pubDate": "2026-11-30T00:42:00+09:00"
+        },
+        {
+          "title": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
+          "link": "https://n.news.naver.com/mnews/article/009/0005770621?sid=103",
+          "pubDate": "2026-11-29T22:34:00+09:00"
+        },
+        {
+          "title": "바둑 변상일, 이치리키 꺾고 농심배 4연승…\"현실 아닌 것 같아\"",
+          "link": "https://m.sports.naver.com/general/article/003/0014351966",
+          "pubDate": "2026-11-29T20:26:00+09:00"
+        },
+        {
+          "title": "‘일본 바둑의 희망’ 이치리키 료 “한·중 기사에 두려움 없어…내 장...",
+          "link": "https://m.sports.naver.com/general/article/032/0003485755",
+          "pubDate": "2026-11-29T20:12:00+09:00"
+        },
+        {
+          "title": "라면·떡볶이·사과…11월 ‘빨간 맛’ 축제 흥행몰이 [제철축제]",
+          "link": "https://n.news.naver.com/mnews/article/009/0005770604?sid=103",
+          "pubDate": "2026-11-29T19:54:00+09:00"
+        },
+        {
+          "title": "파죽지세 변상일, 이치리키 꺾고 4연승…‘바둑 삼국지’ 韓4 中3 日2 구...",
+          "link": "https://www.kukinews.com/article/view/kuk202611290040",
+          "pubDate": "2026-11-29T18:30:00+09:00"
+        },
+        {
+          "title": "식지 않는 K라면 인기에 공장 풀가동… 수출 기지도 늘린다",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611244?sid=101",
+          "pubDate": "2026-11-29T18:05:00+09:00"
+        },
+        {
+          "title": "삼성화재배 우승 기세 탄 변상일, 농심배 거침없는 4연승 행진",
+          "link": "https://m.sports.naver.com/general/article/028/0002834466",
+          "pubDate": "2026-11-29T17:52:00+09:00"
+        },
+        {
+          "title": "변상일, 농심배서 일본 이치리키 꺾고 4연승…한국 7연패 청신호",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631717",
+          "pubDate": "2026-11-29T17:52:00+09:00"
+        },
+        {
+          "title": "[바둑] '4연승' 변상일, 농심신라면배 日 이치리키에 불계승",
+          "link": "https://www.newspim.com/news/view/20261129000135",
+          "pubDate": "2026-11-29T17:40:00+09:00"
+        },
+        {
+          "title": "변상일, 이치리키도 완파…농심신라면배 4연승 신바람(종합)",
+          "link": "https://m.sports.naver.com/general/article/001/0016469912",
+          "pubDate": "2026-11-29T17:28:00+09:00"
+        },
+        {
+          "title": "아모레 후계구도 '반전'…서경배, 차녀에 지분 집중",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2122911",
+          "pubDate": "2026-11-29T05:30:00+09:00"
+        },
+        {
+          "title": "[PMGC 2026] NS 뒷심 부족으로 7위…그랜드 파이널 직행 좌절",
+          "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408275",
+          "pubDate": "2026-11-28T13:12:00+09:00"
+        },
+        {
+          "title": "[PMGC]농심, 건틀릿 7위로 파이널 직행 불발...미라마 넘지 못했다",
+          "link": "https://m.sports.naver.com/esports/article/236/0000258293",
+          "pubDate": "2026-11-28T11:26:00+09:00"
+        },
+        {
+          "title": "T1 '제우스' 복귀···LCK 강호들, 새 로스터로 '월즈 우승' 재도전",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425369",
+          "pubDate": "2026-11-28T09:00:00+09:00"
+        },
+        {
+          "title": "뼈아픈 두 번의 0점 탈락.…농심 레드포스, 건틀릿 스테이지 7위로 그룹...",
+          "link": "https://m.sports.naver.com/esports/article/311/0002084969",
+          "pubDate": "2026-11-28T06:58:00+09:00"
+        },
+        {
+          "title": "모나미·동원·KCC도 K뷰티 뛰어들었다…관건은 '지속 수주'",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026112714494823363",
+          "pubDate": "2026-11-28T06:04:00+09:00"
+        },
+        {
+          "title": "[PMGC] 농심 울린 미라마…단 한 계단 차이로 파이널 직행 '불발'",
+          "link": "https://www.apnews.kr/news/articleView.html?idxno=3053665",
+          "pubDate": "2026-11-28T03:08:00+09:00"
+        },
+        {
+          "title": "크래프톤, '2026 PMGC' 이스탄불서 개막...\"한국팀 3개 출전\"",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=153504",
+          "pubDate": "2026-11-27T22:32:00+09:00"
+        },
+        {
+          "title": "농심캐피탈, 온투업 연계대출 추자한도 초과... 과태료 1억4400만원",
+          "link": "http://www.ttlnews.com/news/articleView.html?idxno=3167223",
+          "pubDate": "2026-11-27T20:18:00+09:00"
+        },
+        {
+          "title": "[MD포커스] 식품·제약·금융까지 ‘K-뷰티’ 러시…생산 1000억 넘긴 곳...",
+          "link": "https://n.news.naver.com/mnews/article/117/0004128706?sid=103",
+          "pubDate": "2026-11-27T19:40:00+09:00"
+        },
+        {
+          "title": "‘2026 PMGC’, 26일 튀르키예 이스탄불에서 개막… 농심·DRX·DK 韓 3개 ...",
+          "link": "https://m.sports.naver.com/esports/article/109/0005646119",
+          "pubDate": "2026-11-27T18:52:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 에스원, 세스코(11.27)",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803811",
+          "pubDate": "2026-11-27T17:24:00+09:00"
+        },
+        {
+          "title": "크래프톤, 총상금 300만달러 '2026 PMGC' 개막… 한국 3개 팀 출격",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363353",
+          "pubDate": "2026-11-27T17:16:00+09:00"
+        },
+        {
+          "title": "[오늘의 겜업] 넥슨·넷마블·엔씨·스마일게이트·크래프톤...\"신규 영...",
+          "link": "http://www.kdfnews.com/news/articleView.html?idxno=191543",
+          "pubDate": "2026-11-27T14:10:00+09:00"
+        },
+        {
+          "title": "[더벨][유통가 인사 포인트] 농심, 세대교체 1년…조용철 체제 안정에 힘...",
+          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251332496560103434",
+          "pubDate": "2026-11-27T13:48:00+09:00"
+        }
+      ],
+      "팔도": [
+        {
+          "title": "[요즘신상] 겨울용 비빔면에 해물·어묵 신라면, 돌아온 볶음너구리까지...",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3453129",
+          "pubDate": "2026-11-30T06:02:00+09:00"
+        },
+        {
+          "title": "식비 많이 나간다 했더니…올해 라면·햇반·피자·커피 줄줄이 올랐다",
+          "link": "https://www.ajunews.com/view/20261129155710893",
+          "pubDate": "2026-11-29T16:06:00+09:00"
+        },
+        {
+          "title": "스몰 럭셔리라더니 정말 깨알만큼 넣었네…고급 과자의 씁쓸한 반전[맛...",
+          "link": "https://n.news.naver.com/mnews/article/277/0005849140?sid=103",
+          "pubDate": "2026-11-29T08:59:00+09:00"
+        },
+        {
+          "title": "삼양식품·LG생활건강·NS홈쇼핑·롯데마트, 상생 공로 인정 받아",
+          "link": "https://www.news2day.co.kr/article/20261127500156",
+          "pubDate": "2026-11-27T14:40:00+09:00"
+        },
+        {
+          "title": "원재료서 라면·식자재까지…공정위 ‘전방위 칼날’에 꽁꽁 언 식품업...",
+          "link": "https://www.fntimes.com/html/view.php?ud=202611271042447689923defd0cc_18",
+          "pubDate": "2026-11-27T11:08:00+09:00"
+        },
+        {
+          "title": "짬뽕 라면 '원물' 차별화",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084403",
+          "pubDate": "2026-11-27T00:00:00+09:00"
+        },
+        {
+          "title": "롯데웰푸드 돼지바·구구콘 등 크리스마스 에디션 출시…식품업계, 한정...",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769165",
+          "pubDate": "2026-11-26T15:24:00+09:00"
+        },
+        {
+          "title": "\"크리스마스엔 아이스크림\"...롯데웰푸드, 한정판 빙과 비수기 공략",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2122756",
+          "pubDate": "2026-11-26T14:28:00+09:00"
+        },
+        {
+          "title": "“바지락이 통째로”…라면업계가 ‘진짜 건더기’에 꽂힌 이유",
+          "link": "https://n.news.naver.com/mnews/article/018/0006415470?sid=101",
+          "pubDate": "2026-11-25T16:37:00+09:00"
+        },
+        {
+          "title": "라면 2026년 11월 브랜드평판...신라면, 불닭볶음면, 짜파게티 順",
+          "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230075",
+          "pubDate": "2026-11-25T12:44:00+09:00"
+        },
+        {
+          "title": "공정위 조사·실적 부진·노동자 사망…함영준의 오뚜기, 여전히 '갓뚜기...",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=322854",
+          "pubDate": "2026-11-25T11:07:00+09:00"
+        },
+        {
+          "title": "공정위 대형 담합 과징금 절반 가까이 '식품업계'…국고채 담합보다 많...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507767",
+          "pubDate": "2026-11-25T10:46:00+09:00"
+        },
+        {
+          "title": "삼성전자, 인사 칼바람…DX 승진 줄이고 HBM·로봇 인재 중용",
+          "link": "https://n.news.naver.com/mnews/article/011/0004685939?sid=101",
+          "pubDate": "2026-11-25T10:40:00+09:00"
+        },
+        {
+          "title": "라면 브랜드평판 2026년 11월 빅데이터…1위 신라면·2위 불닭볶음면·3...",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=630494",
+          "pubDate": "2026-11-25T10:14:00+09:00"
+        },
+        {
+          "title": "[빅데이터투데이] 라면 2026년 11월 브랜드평판 랭킹... 1위 신라면, 2위...",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=400008",
+          "pubDate": "2026-11-25T09:54:00+09:00"
+        },
+        {
+          "title": "신라면, 11월 라면 브랜드평판 1위...불닭볶음면·짜파게티 순",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=141377",
+          "pubDate": "2026-11-25T09:02:00+09:00"
+        },
+        {
+          "title": "“컵라면에 마요네즈 뿌립시다”…상식파괴 K라면, 러시아서 80억개 팔...",
+          "link": "https://n.news.naver.com/mnews/article/009/0005768508?sid=103",
+          "pubDate": "2026-11-25T08:17:00+09:00"
+        },
+        {
+          "title": "올리면 담합, 버티면 적자···족쇄에 갇힌 식품가 '비명'",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2496355",
+          "pubDate": "2026-11-25T08:00:00+09:00"
+        },
+        {
+          "title": "신라면, 라면 브랜드평판 2026년 11월...1위",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261125075228820046a9e4dd7f_30",
+          "pubDate": "2026-11-25T07:54:00+09:00"
+        },
+        {
+          "title": "라면 브랜드 빅데이터 7% 증가…신라면 선두 속 불닭볶음면 약진",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507725",
+          "pubDate": "2026-11-25T07:02:00+09:00"
+        },
+        {
+          "title": "라면 ‘손맛’ 500종 데이터 추출…팔도, AI로 최적 품질조건 찾아",
+          "link": "https://n.news.naver.com/mnews/article/011/0004685737?sid=101",
+          "pubDate": "2026-11-24T18:07:00+09:00"
+        },
+        {
+          "title": "팔도 도시락, 러시아 찍고 中·베트남 공략",
+          "link": "https://n.news.naver.com/mnews/article/009/0005768352?sid=103",
+          "pubDate": "2026-11-24T17:26:00+09:00"
+        },
+        {
+          "title": "루돌프·산타 입은 과자·라면…크리스마스 감성 담았다",
+          "link": "https://n.news.naver.com/mnews/article/277/0005846959?sid=103",
+          "pubDate": "2026-11-24T10:58:00+09:00"
+        },
+        {
+          "title": "팔도, 계란탕 더한 '팔도비빔면 윈터에디션' 출시​",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=362991",
+          "pubDate": "2026-11-23T14:46:00+09:00"
+        }
+      ]
+    },
+    "disclosures": {
+      "오뚜기": [
+        {
+          "report_nm": "주식등의대량보유상황보고서(일반)",
+          "rcept_dt": "20261126",
+          "rcept_no": "20261126000323",
+          "corp_name": "오뚜기"
+        }
+      ],
+      "삼양식품": [],
+      "농심": [
+        {
+          "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+          "rcept_dt": "20261125",
+          "rcept_no": "20261125000159",
+          "corp_name": "농심"
+        }
+      ],
+      "팔도": []
+    }
+  }
+}
